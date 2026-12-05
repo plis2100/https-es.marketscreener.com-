@@ -89,7 +89,8 @@ jobs:
       - name: Instalar dependencias
         if: steps.horario.outputs.ejecutar == 'true'
         run: |
-          python -m pip install -r requirements.txt
+          python -m pip install -r requirements.txt playwright==1.56.0
+          python -m playwright install --with-deps chromium
 
       - name: Crear RSS
         if: steps.horario.outputs.ejecutar == 'true'
