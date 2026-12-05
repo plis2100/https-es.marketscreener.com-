@@ -6,11 +6,13 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from html import escape
 from pathlib import Path
+from time import sleep
 from urllib.parse import urljoin, urlparse
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 
 from bs4 import BeautifulSoup
 from curl_cffi import requests
+from curl_cffi.requests.exceptions import ConnectionError, Timeout
 from zoneinfo import ZoneInfo
 
 
@@ -20,7 +22,8 @@ ARCHIVO_RSS = Path("feed.xml")
 ARCHIVO_ESTADO = Path("estado.json")
 
 MAX_NOTICIAS = 2500
-MAX_TRABAJADORES = 8
+MAX_TRABAJADORES = 3
+ESTADOS_TRANSITORIOS = {500, 502, 503, 504}
 
 
 SECCIONES = {
@@ -388,31 +391,32 @@ def descargar_seccion(nombre, url):
         flush=True,
     )
 
-    respuesta = requests.get(
-        url,
-        impersonate="chrome",
-        timeout=30,
-        allow_redirects=True,
-        headers={
-            "Accept":
-                "text/html,application/xhtml+xml,"
-                "application/xml;q=0.9,*/*;q=0.8",
+    for intento in range(1, 3):
+        try:
+            respuesta = requests.get(
+                url,
+                impersonate="chrome",
+                timeout=15,
+                allow_redirects=True,
+                headers={
+                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                    "Accept-Language": "es-ES,es;q=0.9,en;q=0.7",
+                    "Referer": "https://es.marketscreener.com/",
+                },
+            )
+        except (ConnectionError, Timeout) as error:
+            if intento == 2:
+                raise
+            print(f"{nombre}: {error}. Reintento en 3 segundos.", flush=True)
+        else:
+            estado = respuesta.status_code
+            print(f"HTTP {estado}: {nombre} (intento {intento})", flush=True)
+            if estado == 200:
+                break
+            if estado not in ESTADOS_TRANSITORIOS or intento == 2:
+                raise RuntimeError(f"HTTP {estado} al descargar {url}")
 
-            "Accept-Language":
-                "es-ES,es;q=0.9,en;q=0.7",
-
-            "Referer":
-                "https://es.marketscreener.com/",
-        },
-    )
-
-    print(
-        f"HTTP {respuesta.status_code}: {nombre}",
-        flush=True,
-    )
-
-    if respuesta.status_code != 200:
-        return []
+        sleep(3)
 
     soup = BeautifulSoup(
         respuesta.text,
@@ -583,7 +587,8 @@ def descargar_todas_las_secciones():
     if not noticias_totales:
         raise RuntimeError(
             "No se encontró ninguna noticia "
-            "en MarketScreener."
+            "en MarketScreener. Se conserva el último RSS publicado. "
+            "Consulta los estados HTTP y los recuentos por sección."
         )
 
     noticias_totales.sort(
