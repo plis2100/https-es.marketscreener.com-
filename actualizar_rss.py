@@ -418,11 +418,17 @@ def descargar_seccion(nombre, url):
 
         sleep(3)
 
-    soup = BeautifulSoup(
-        respuesta.text,
-        "html.parser",
+    noticias = extraer_noticias(respuesta.text, nombre)
+    print(
+        f"FIN: {nombre} — {len(noticias)} noticias; "
+        f"{len(respuesta.content)} bytes; URL final: {respuesta.url.split('?')[0]}",
+        flush=True,
     )
+    return noticias
 
+
+def extraer_noticias(html, nombre):
+    soup = BeautifulSoup(html, "html.parser")
     contenido = soup.find("main") or soup
 
     noticias = []
@@ -477,6 +483,14 @@ def descargar_seccion(nombre, url):
         if len(descripcion) > 1800:
             descripcion = descripcion[:1800]
 
+        fila = enlace.find_parent("tr")
+        marca_fecha = fila.select_one("[data-utc-date]") if fila else None
+        fecha = (
+            marca_fecha["data-utc-date"]
+            if marca_fecha and marca_fecha["data-utc-date"]
+            else obtener_fecha(descripcion)
+        )
+
         noticias.append(
             {
                 "id": crear_identificador(
@@ -485,9 +499,7 @@ def descargar_seccion(nombre, url):
                 "titulo": titulo[:300],
                 "descripcion": descripcion,
                 "url": url_noticia,
-                "fecha": obtener_fecha(
-                    descripcion
-                ),
+                "fecha": fecha,
                 "seccion": nombre,
             }
         )
@@ -496,18 +508,44 @@ def descargar_seccion(nombre, url):
             url_noticia
         )
 
-    print(
-        f"FIN: {nombre} — {len(noticias)} noticias",
-        flush=True,
-    )
-
     return noticias
+
+
+def descargar_listado_renderizado():
+    from playwright.sync_api import TimeoutError as PlaywrightTimeout
+    from playwright.sync_api import sync_playwright
+
+    nombre = "Todas las noticias"
+    print("El HTML del listado no dio titulares. Comprobando la página renderizada.", flush=True)
+
+    with sync_playwright() as playwright:
+        navegador = playwright.chromium.launch()
+        try:
+            pagina = navegador.new_page(locale="es-ES")
+            respuesta = pagina.goto(SECCIONES[nombre], wait_until="domcontentloaded", timeout=25000)
+            if respuesta is None or respuesta.status != 200:
+                estado = respuesta.status if respuesta else "sin respuesta"
+                raise RuntimeError(f"El listado renderizado devolvió HTTP {estado}.")
+
+            try:
+                pagina.locator("#newsScreener a[href]").first.wait_for(
+                    state="attached", timeout=10000,
+                )
+            except PlaywrightTimeout:
+                print("No apareció la tabla de titulares dentro del plazo.", flush=True)
+
+            noticias = extraer_noticias(pagina.content(), nombre)
+            print(f"Listado renderizado: {len(noticias)} noticias.", flush=True)
+            return noticias
+        finally:
+            navegador.close()
 
 
 def descargar_todas_las_secciones():
     noticias_totales = []
     urls_vistas = set()
     errores = []
+    listado_principal_vacio = False
 
     print(
         f"Se descargarán {len(SECCIONES)} secciones "
@@ -536,6 +574,8 @@ def descargar_todas_las_secciones():
 
             try:
                 noticias_seccion = tarea.result()
+                if nombre == "Todas las noticias":
+                    listado_principal_vacio = not noticias_seccion
 
                 for noticia in noticias_seccion:
                     url_noticia = noticia["url"]
@@ -583,6 +623,9 @@ def descargar_todas_las_secciones():
                 error,
                 flush=True,
             )
+
+    if not noticias_totales and listado_principal_vacio:
+        noticias_totales = descargar_listado_renderizado()
 
     if not noticias_totales:
         raise RuntimeError(
