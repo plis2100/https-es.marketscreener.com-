@@ -1,5 +1,565 @@
 [
   {
+    "id": "b6733d0680a06e5145bca4b4c01ad48e507d9e7a67fdb0168d124c30f2d568ab",
+    "titulo": "Argentina registra un superávit por cuenta corriente de 790 millones USD en el tercer trimestre",
+    "descripcion": "Argentina registra un superávit por cuenta corriente de 790 millones USD en el tercer trimestre",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYk9BUjVQbUgxdG5zSkNiSWwtVWo1blo5VEIxSVAwN2VqT3R1SldDOUJ4ck90SXZfanB5ZzBURmEwMGVhQThpX3k3TWFMTkFiVWtlUmctNHNsNWFuUEhmY0JadGlCdWVoekd1Y2dhNFlwc25LUzZhanRRMnRrYTk2a3o2UjJIc0tTczY4bkxTZHhoQjhvVXN2bFdGTjlnUXJiRi1OVjIwNUg2UTZoSDN1RWJXeEs4VUNKUS1CeWRhWUM1SnpPUF9NYUMwMjNqZm5OYWZFV1RMU1ZvYkNHTFc4WThXdzA1QQ?oc=5",
+    "fecha": "2026-12-22T19:04:14+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "1c8612e3933d0564677c932436464c70114c882d55535298668ba2a0e1ab78ed",
+    "titulo": "Congreso argentino aprueba presupuesto de Milei para 2027",
+    "descripcion": "Congreso argentino aprueba presupuesto de Milei para 2027",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTdvVmw3aU5NNmhvVVphZ2dnZGxXSVJLVGhobHNqU1ZIcmZGOXVRN0JIOG43SGZJZktieFVucWZ5S3dydTlZbGtuMm9GV1ZCWllMS2phYmE5MmtCT2xLZmltc0psWVBOaDhGNWVBT21aMHBkSEtZdHAtUERFb2NyaEcycFVfNTZsbmVSRVlMLVlOdjJ6NTZmZmtLaE5qMmd1LXlRX1RrQVByMkcyMjFSZ0kwQQ?oc=5",
+    "fecha": "2026-12-22T18:58:18+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "e9895bd33198d62abafe64e0683e96a038694437af345959be346ef0558dee51",
+    "titulo": "Chorus Aviation Inc. anuncia cambios en su consejo de administración",
+    "descripcion": "Chorus Aviation Inc. anuncia cambios en su consejo de administración",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeVU5M1Jwb0hJUlYydVNhOEFydnplQW9jdW14bzFENkdTVjN6R2dDSVltbGx3RjRnd0tZSXctc1h2S2wtLW9nZUhNMVB4V0VaRzhmMXI2cmZzZWJ3X0I1TEt4bG1NUjFQeFgxN2dnU2N4UzQ1MWR5UjJoejJ5ejZ1cDFPdGI4ZkoySnFYZDJvTVNnR2FfZkM5ZHJ0SnF2OVZkQURpMlF0UmstQWVxdTFoclYxZWtGYXBSV1Z2OVppdUI?oc=5",
+    "fecha": "2026-12-22T18:35:51+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "fcb5c0f86341c31e3687b90e8bb8ccd11dd3435158ad4c834285629705615fdb",
+    "titulo": "BetterLife Pharma Inc. anuncia cambios en su consejo de administración y comités",
+    "descripcion": "BetterLife Pharma Inc. anuncia cambios en su consejo de administración y comités",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHU1Ui1pcXROZGFMSGl1dDJvQVNBUFlPak84dGZ1ZVZxenEzd1NFeS00M0ozYjFKVzVhd1hjMEtXZDdJNFVBWF8tM0NmX0JMZ1pDSWxic2JTajB3SGxYWXNMZnByMW80OVZuYnFWamd5LTJReV94ZW9XVG9OcWFkN092T0Nmd0czajJfT0c3Z2Ytb3otVS05M29mVTlPZVo0azh6dmhVamh4RWZOT3dPbjZyak9WVnVubVJQSEpXNnhlcnNVT0M5eFdXYVRneG5T?oc=5",
+    "fecha": "2026-12-22T18:35:42+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "808c448962498cb85d8ea66386dc6a9076df8f94252db38e264dccd9775a7177",
+    "titulo": "Cae la rentabilidad marginal en la subasta a 20 años de Estados Unidos respecto al mes anterior ante una mayor demanda",
+    "descripcion": "Cae la rentabilidad marginal en la subasta a 20 años de Estados Unidos respecto al mes anterior ante una mayor demanda",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS0g1Q0ZVa291VjFsa3k5a0tIWDIxSWlOYUwzeHFaMmZ1MWlDUElaX3o0TDJjWTBsRnJSWHltaVhHaFpKYmp4a18wY2NjU3NwTXdmdEVjYWc5S21HajQyMGxqay1pOThCUllxWE9iZFcxcTljWEpMWm5NV1gzNFk2MUwwOE9hNEhaeUJNTEJkQ1NNdURZMnd4VENTUkZycFRsS0g3em80cXRmc3lLVDRldE1BUHlQcHZyQ19ncjJ2eS05MWVpeDRvTUVrQnF4YWlRVGZHN1RKNncwYUJRUE5pdGxrNS15S2stRXQ5Vw?oc=5",
+    "fecha": "2026-12-22T18:12:29+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "4a80fe393e549bf514cc47a208a0d64505a86fd636ccb64b42b4e79b09b3732a",
+    "titulo": "El rendimiento marginal del bono estadounidense a 20 años se sitúa en el 5,440% frente al 5,459% anterior; la ratio de cobertura alcanza 2,80 veces frente a 2,63 previas",
+    "descripcion": "El rendimiento marginal del bono estadounidense a 20 años se sitúa en el 5,440% frente al 5,459% anterior; la ratio de cobertura alcanza 2,80 veces frente a 2,63 previas",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT0theUJ0ZjVxeGVKSFFxSDhkVjRGc3Q5SkhMV0NuNVk1V2RjUm1zWXI1cFdiY29rSmkyWTBsSHJycE5faklONGVDem5qUi1DbUd5UEZpR2JEVXZheUE5WTRoUXBIalFVbWVUZWZ3Ym1jSW1xWVB3RXlrZ1lXdjRZQXdHVnJ0SktYSzMyY3VKQ1pIVFRMaFVPUHRBUGNvTU1xRTZOdFNaLWZFMmNKTWhvUTZHekRMa2NTZE5ueDJwSFZ4WHhrTHdsY2xSTUNZbEdXVnBuN1NUX01UcFdZOE1WdjhRUXNnYWxxUWc?oc=5",
+    "fecha": "2026-12-22T18:07:16+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "1a4ef91d2832ccc6bc9c8fb3b3163700b49cad3cdb0c1c0c19844ce60e255269",
+    "titulo": "Fable Media Group AB aprueba un dividendo pagadero el 4 de enero de 2027",
+    "descripcion": "Fable Media Group AB aprueba un dividendo pagadero el 4 de enero de 2027",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzVRdjBvN2Q5aDVHakJ4V1VOM1ZfMVNZN2pXdE00Qm9oSm54S1FROXZzVWxFOTF5bXpnRHZiV3BwSEFybExWMnlFcFdrYzFhdG9HdlYtajhDUWRqR19GbDdoQ1RzTV83bU1Uc05NSkFVSFptN2NTMFpyTFZjM2NwUXBtVmM0RWVUbVZsQ0xzdEcxTVppam9VczB3Z3hXUXI0N2d3OVZ3T0JEVExFVlM2d05QZXRGLUI5RzNCYUt5WUJBT2NQcEhJ?oc=5",
+    "fecha": "2026-12-22T18:05:54+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "8f2e5f48de51b2389206089c310cdb97fb2e2aea9e6d51787940615072441cf3",
+    "titulo": "Bath & Body Works, Inc. : Jefferies & Co. se mantiene neutral, sin recomendación.",
+    "descripcion": "Bath & Body Works, Inc. : Jefferies & Co. se mantiene neutral, sin recomendación.",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGZHaGRHWk0xX3o1ekw5QVVSQ2FQaTdMWmU2eUk0ZS1SUEVNc0otT0JoWVBYYzVXSWY4Q3d4VDdlc0s0RG5zMTUxeWZiLUh2NDJaNTl6VXJjbzJ2T0ZvSm9zWVZWV1FKdEgzRWFfUnh0Y3VJb1VqWmFldlVZS214UkJvcUtwVVR4bVZPOXc0X0l3NUhqb1ZkbGQ2QzlISDM3REotejV6cWRsODc3cnVjV3FpUVlLaHBObGpGQ2ZrYjNlVTdF?oc=5",
+    "fecha": "2026-12-22T18:03:38+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "21c8b4128896c1a9c6c28a1cf2747117ae84a76915f52dddfc7e1f23e7124ed1",
+    "titulo": "Thales: la Fiscalía Financiera francesa archiva la investigación por presunto soborno y corrupción en la empresa",
+    "descripcion": "Thales: la Fiscalía Financiera francesa archiva la investigación por presunto soborno y corrupción en la empresa",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb081dUhMTnhVXzZCUm5kZFFJMkE4NFJWZUlNYUtUZm51UFBsTVExUkZJekZwZzJ5Wi02Qm5GUEZrZkl5eXRnaEpUbU1MWUp6emRDSktYam1GMjhJbUJLZDBFQXVIYS00bkNLYWhMbWJhcEN2cVBQTm9aU1VxSWkxR0dtdmUtSjZha0EwdG1kb21wSnpuV0hxN05WMDE1dGctcjY5RTM1a2h3R2IwbWo0OXZGMDEtNnkxU3FxeXZiUV9RYkNRY3BSeDdna2I0cUwyemhwaUtfQVBVV2k0MllXQVRRRWNrYlBnTmJj?oc=5",
+    "fecha": "2026-12-22T18:02:06+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "77208780a21755ddf53c8f4db7b765aa915fa540f9117dbf189f4d09488a607a",
+    "titulo": "Banca Ifis concede exclusividad a Hoist Finance e Hipoges para la venta del 75% de su cartera de préstamos dudosos y su plataforma por 1.000 millones EUR",
+    "descripcion": "Banca Ifis concede exclusividad a Hoist Finance e Hipoges para la venta del 75% de su cartera de préstamos dudosos y su plataforma por 1.000 millones EUR",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGEwU1hFNm1JSGRHU1hRQUNZWUhibzVzSGlXWXR0OGlSaVI2MUVIbE9maTNwNW8wQXpMY0tiUVI4QkVQRHU3N2VZOWJDMmgyQ1BEeFR0NFpoVjZ0YjRvTW1lbTNLM3NBd0FpOVh3Yk5IVjdGX25uY1dxbmJDd20wZTZIQ0dPbjdhaVBkdThlMFY4TUJTOHFoUS14Ymxld0Q1enJTYWhQVmNCdGtkeU13RFFOMkpDRVlLbkxhdHg1U3B1SVNYeDhXSzFUYlpZdGJMZGJXdmg1ZzUxRlNMSjRaa2NMTTBPLXRVeC13?oc=5",
+    "fecha": "2026-12-22T17:51:05+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "45e970c3c01435eb2051bc8535f98e418951e13a03b560075b40536a7d1543b0",
+    "titulo": "Ortelius International AB nombra a Anders Berglund nuevo consejero",
+    "descripcion": "Ortelius International AB nombra a Anders Berglund nuevo consejero",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSGVzVEdKeUlZU3laNTVNb3lrTGxISHBNbDFlRVpUR2RHRnlYZ1pxVmhWekZlY2VGTTY4STByVFNCZm1abkl2Q0k4ZGEzdTBWamVXSXR6Z0hCTUktYjRfdUhTVlJ5azR1RndQUkVfVVZDZ3JwWjZxSWRjdVNqQnVwaTNGTk9xWE5KbjFwQmlFVnVuZmFlTEs3MTZjN0NfNkphWUsxNkFGOG56SjVxUjRIcmZOZjZiOUFxLWYtR29CNA?oc=5",
+    "fecha": "2026-12-22T17:50:37+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "bd0f69e720d772a2118f692e70bd8771c43d2913068054211eff574fb506ae90",
+    "titulo": "Soja cae en Chicago, operadores esperan reporte inflación de EEUU",
+    "descripcion": "Soja cae en Chicago, operadores esperan reporte inflación de EEUU",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeGZ0ZkhXV21XUE1UOGlBbDRvMUtxNzAwcVhzRG04X3BmUHcwajlDNVhzd09EMTZEbk1FcXVMSjVwUEk0MUVVOVhrWkt2anVaeFVReU81Z3VvNjhkV0s3d05KeW5WbC1XTENRZzhvMFZMNlhiWHRaY3RLdW5nc3FkWC1nVlUwSXNRMHc2bG5rc2RrT2tya0h6RWZwZHhFeDR2eEY0SlB6REtKU0ZvOHl4ajBvNjl6Yjlnc1otNA?oc=5",
+    "fecha": "2026-12-22T17:47:19+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "98d9cf4424d6fc68b3675531992c77e87cbe168fbb29e6b23cd6a52f7c7656ea",
+    "titulo": "Google, filial de Alphabet, retira voluntariamente su demanda contra SerpApi",
+    "descripcion": "Google, filial de Alphabet, retira voluntariamente su demanda contra SerpApi",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0RrNEI2Mk0yc1dSZ28wMkRJcHNOVVJGUHRCeFZsS2p0bEdFTXBhRmpERnJPakJ2cEhzZjNqSmxiV0ZoLVBRRVUwV2NrVk1COWN2bERfbnBQT1llNmNzYnFLWWRONldJT0tVWWZkQlpuU2hzRk83REZPelRiNWtNdDZ2dWdSc0VsT2FRVzd6eUNlMVVlZkh3MllIYk1Ld2VNTndNTUZfclNySk5sYUNYWHdVXzlMSXk1R3RLZTNKYV9uN1FVUTRUdDNn?oc=5",
+    "fecha": "2026-12-22T17:46:33+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "2ee7f8a13a68331231a86e3c320fe553d57a6cfd62385864de02f7f480c1acc6",
+    "titulo": "Nexum Group AG acuerda una ampliación de capital no dineraria mediante la aportación de Nexum Projekt GmbH",
+    "descripcion": "Nexum Group AG acuerda una ampliación de capital no dineraria mediante la aportación de Nexum Projekt GmbH",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbVVlamQ5OENCcl9LQzNPc2pKSDk1UkxmZnJYVHdJNVAwU2RJTmVqNFYwbTdRZTlpUHZLWkxiSDNJTzFsbmJZaUNoeUVldzUwUExrZWw2YXdRVlJJV0RPaTQtcy1yQ2RQR3hHUDhwUEdZV2dzZTNjcTBoMXVWNy1DRVlIMDhGNEFqTm9PSzJqVG9mcVF5NXN5OGRoZ1c1ZXd4czRkLWFxX3J6WEQ3d1BCaXAzUDRoSVJldnpqVU01eFpwSkQ5cFJpVlpiUjVzX2EySXlJLVd0TVN1eko0elVkV2Vzc0h5S0lwSEM3dA?oc=5",
+    "fecha": "2026-12-22T17:43:07+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "466e1d5d96a968f44726a4da9f1c4845ad3c21d99299ac0fe024780239afc328",
+    "titulo": "EE. UU.-China: el Congreso estadounidense amenaza la tregua comercial",
+    "descripcion": "EE. UU.-China: el Congreso estadounidense amenaza la tregua comercial",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXlDeVRJZU45YWJpZmczQXd6eEhaWjc4OU81R3hjWGdGSFdzY1htNFdaMmFVUEhpcXRPTnprRDg5Vml4c3gybm5MTF9nWW1DS2ZlNGUxc2paUkpMLW5JSUtyU2I4VVNRX2otcGZoeXQ1aTA5Y0t3dTUwaWZEbzZGQzA3S3dYQUFBUGpfLXZyQmxfV3FCRmUwNk9adWZEUHZBTTBUT2JMYURoWTZhbW5KYVlhU3BVaUN4SC11bTRzaw?oc=5",
+    "fecha": "2026-12-22T17:36:18+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "6c7f3f795d9d9ae73b5f2e4d45514cccea86472a4cbee33c3927bc7b9f714926",
+    "titulo": "Iberdrola y dos valores más que han perforado resistencias este martes",
+    "descripcion": "Iberdrola y dos valores más que han perforado resistencias este martes",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVG9HcHNwWG9pS29KOG8yTUhxb3R1dTFYNTZtLXg3ZHgzNmdnVEJrYmNxdmdfNVdUbVNoblRadUhKUXIyQXBOME53Z2U5Z1M0NmtEQ21XbjhlQk9Tb3hQWWR6b0ctX1dWNVZJN01YTlhCMlNoOTgwZVdvdTU2cVRKT2ZTWDdTVWZrTXU0dDY2Sm1GdFluTzdIWVNfcTBPdTJoZGpsaTBCMkVNODZjUmY5M1V3ODdoM2FIc1FTc2F3Z1dOSzRY?oc=5",
+    "fecha": "2026-12-22T17:27:16+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "a40fb82be329ddd1f15539928a89e60c8f54afbd7b3b8e49c2eba582ef624f6c",
+    "titulo": "Las acciones de Anglo American caen después de que Chile presenta una querella penal por derrames mineros",
+    "descripcion": "Las acciones de Anglo American caen después de que Chile presenta una querella penal por derrames mineros",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYUpXN3lDY0pvSkdvWlZjeDZ5NDg4ejNvdFduRVFFY1VqZGpWdTZkYlJvX0kwWHpMMmVxVXhldi1QYlhsbXRLZjNndnZmb2ZGZlZFZFVuNFFsMVlrc0hnaG50eU5HaGkwUDFFbnhnbXRiQm9xYng3ODhUWV9aNThvbWpCZlE1MkJNSUZCaEFmeVpLT0NHcXhBTTRwNElHTldzbWRKTzF5NEc2ZkQ3UEt3OFZSN3NxbU9UcEphM1NpRF9pWjBaN1Y3eVRBUGlZelh2YS1wQkgtM3BvWlRDSmZCbkg0SkFuMGJiRW1xRg?oc=5",
+    "fecha": "2026-12-22T17:23:26+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "c6d925ce55930e97a954f9d2845cb597b8823eec5b97b115994cedf67f6cb599",
+    "titulo": "Nvidia: S&P rebaja su calificación a 'AA-' por el elevado riesgo de gestión y gobierno corporativo, con perspectiva negativa",
+    "descripcion": "Nvidia: S&P rebaja su calificación a 'AA-' por el elevado riesgo de gestión y gobierno corporativo, con perspectiva negativa",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeXp0UXlWQkwzSHhWVEtFMUpVOHZvMWNlSVVDNFVVWFNCWkRVS2NpejBBakZpZUdYaVYtYjg5bUJScWstVVVYNmhrX0VBLTlfYXBzV3daT2ZQOFRoM0RkWGduTHRIQmdIY19ISG4tUV9iQ3hiS1Y1d2d2UERJb0l6ZUV4ajdpQjVkdUppcXZXd0dkMVhYNll3eXhtNlpsa3dqc1UyQ3laUDhJNEk4S3hJMlhLYnJ3NEpjejdpdVRHR2NqRDNBQXVwZU1mZndPUlZrU19oVWRMMHZIQ3pZQTA4OWJMXzk?oc=5",
+    "fecha": "2026-12-22T17:15:05+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "4ffcfded747bcb807f95d73d71fd35e63db9a0fedacc4dc07f0fb52e0a48042f",
+    "titulo": "Alan Allman Associates publica su calendario financiero para el ejercicio 2027",
+    "descripcion": "Alan Allman Associates publica su calendario financiero para el ejercicio 2027",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWNlTExOUlNIdGlfdmVKRkpLV09lZ3Atb1ZQOVlSa01ydEJ5a0RvakZBZkVpREpFdHk3bEFQbTJxamJUYWZubEkwNm5nNzExVkpXNjZrZy1ubVBqYU4tdGluR0o2dUlpNDl1YWJQb3pCVEpIVmFEMEZQSURycThiby1PZUlzbXpJTzNpcDJGQ1dvY0R0ai02X1lJZ25XU0xFZWNicjJhYWdTcHpFREZURk50ZEc4R01vOF9jSzlybzFSUE9yUWVldnR2c0lrZjQ?oc=5",
+    "fecha": "2026-12-22T17:13:04+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "bf0f037370302b3f811a9cf16ac13bd5d8c0cc899b76926d5c44b25c81a51a5e",
+    "titulo": "Dolfines despliega cuatro herramientas digitales basadas en IA para transformar sus actividades",
+    "descripcion": "Dolfines despliega cuatro herramientas digitales basadas en IA para transformar sus actividades",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOHNFZVdEOEl5SUoxb0tSUEFzN2M5QThUclRmUFNCN0ZmWkRfYUlsQm1jSVl6M0hFbHRRWXROVDZaX3huU3BFSURPaExJQmJSWlgwZXRGQi1fNnlmYW5kRk81NFFJME5hYlZPX3BrSFkwSTRFU2dlTlhWeTFCcDczWlpVQk9UN2JJWWhndFYyM05DVWcxZUFkeFlNUEVuNHFxQ04zTm9FeTZIb1hkb3N4MEdWZWRGZDl4WklueEFIdWtTaGx1OWdoQ29xQ1BmdnhOVm9QR0dWMDJHcGtWaURaLWRiMllsdw?oc=5",
+    "fecha": "2026-12-22T17:12:13+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "88e9ca0302061a9f276565951b9690c0bc1b8535eef4ad01381687c96474008b",
+    "titulo": "Doxee obtiene una subvención de más de 1 millón EUR de la Región de Calabria",
+    "descripcion": "Doxee obtiene una subvención de más de 1 millón EUR de la Región de Calabria",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQTN1d2pjb1FzcVdrMlN3aEdRTng1WXQxQ0hCdFlMakJ1YVpocmt2VFd0SGZYejVRcm1sb2tMX2RHQzFSQmwtNnJZdHpZWUItTEpQWE94MWhnSEpNUFM0T0RqZXRvTmhyRGhfMWw3N0h6SUlZZThPWElCWlktVnVBN2t0Nk1EYzFXekRjSUVCTGY0WGdHaVVMbFFpQmxiTDh6N2NYNHI0YzgtM1gwaGJxblA2V3liYWNrbThqZ2J3V2VfazczYUtUV2tCdG8?oc=5",
+    "fecha": "2026-12-22T17:10:24+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "1dc1e804e0d40a38b30366286916795f8c0a3311981a13eb58076c5139b28e3c",
+    "titulo": "S&P rebaja la calificación de Nvidia a AA- con perspectiva negativa",
+    "descripcion": "S&P rebaja la calificación de Nvidia a AA- con perspectiva negativa",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdktkSFl3cHA3V21XUXp6MlQ1NjdXRElfNTN0OUh1ek5fc20xZkNfTFJ3WFJ6WUFCTnRZcEptaUdTd2dzVU5wV1plOWlTaXR6RWlQVnpHSWx0QXhwbzVqSThVTHZoZWN0YWE5M3dhbW1Md0FjVXU5ZURFblB6WWF0N2dUNnBqR1BDQ1VDRzNwQjB6dmhzWXBYdEJvU1UzeFpteWQtaVBLS3pzeEpNN0xMRndwNTRlSm15M29RZ0JuWQ?oc=5",
+    "fecha": "2026-12-22T17:10:23+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "3f4080187b93e92a256c2abcb78d2420afb9c7ed12c7c60f68e0c1096e4819df",
+    "titulo": "Nvidia: S&P afirma que sus fundamentales operativos y financieros son sólidos, pero advierte de que las posibles infracciones del control de exportaciones y las investigaciones en curso suponen riesgos crediticios a la baja",
+    "descripcion": "Nvidia: S&P afirma que sus fundamentales operativos y financieros son sólidos, pero advierte de que las posibles infracciones del control de exportaciones y las investigaciones en curso suponen riesgos crediticios a la baja",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ0NrMFE1Qmw0eS1Yc0daVGVrRUFRX0lTNFFLZ0xHSzU4LWc5WFBOS1l4V2t1NWhEWGtaTGl3ZHJfZFdsMkZ1Qk5nNWI0TkdNakUzVE9DN0Vta2ZFYy1pNXVhU3h0UzZQOEtVYjM4SFFwRnZQa3hrRW1WRHZKbFM4RXh5U2ptUTNMV05Nb0ZTaGQtR21BamtDdV8xQkdRSnc5SEpJOURwZHZoQWNpOVF3Yjh1MGJnZnlncUo3XzJhSXNfVWRHVGxjRUd3ZjRmOUwwcjBYZHIwYkFYQXZSR1FKR1dfRmxoaTZa?oc=5",
+    "fecha": "2026-12-22T17:07:04+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "435e3b77d5f7e6f3dea9dcdc8b321ca3d52bb05bbe1c3c51de084c585e498c74",
+    "titulo": "Bogart presenta su informe semestral corregido y amplía sus pérdidas netas",
+    "descripcion": "Bogart presenta su informe semestral corregido y amplía sus pérdidas netas",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR2k4OTQ4TjQ3S21Ick5wZUtIM0ZZblNrN1JaWC1uWURJdnpnYXZ3aF80QlEtLUFFM0d5MXNNX083d1QxczlOcXR2MzJwZllOcDhraFZVeHNhQXZQbVJXWUcxa25oOW5xTGhaSWFTTnZnZjNkSG9PNkQ5eEUyb3RtUGh0ZE1wSGhvWXc4SXRycXpZbEJ3WmZOM2lZNEM5cHpsVTN5UmdaeExwOTVDOG4zc1R3bDlGNTBYOUhjempWZC1VaFpXUmlmTG1B?oc=5",
+    "fecha": "2026-12-22T17:02:26+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "d55090da6121c8d6238539bf16a7978ddd90bdc48f153ced0603e3d384812c21",
+    "titulo": "Endesa autoriza un séptimo tramo de su recompra de acciones por 485 millones EUR, que se extenderá del 4 de enero al 30 de noviembre de 2027",
+    "descripcion": "Endesa autoriza un séptimo tramo de su recompra de acciones por 485 millones EUR, que se extenderá del 4 de enero al 30 de noviembre de 2027",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUDY5VEpkOU1qUHFZMzBycGxJQl93bWpfUUJGWmxmWWF3bUxiY2cydGwtb1k5alBQWTNCaklGRTR2cUJPc2lMeFlxa3owQ1c5T093dHJaQkxnbklsaVFHdWdlcHVnZzd0bjAyZ2E5SFJaUDI4dGdHa194NnpmQmRSMjhRZzZZWnQ5dWZTbkoyR0d1VkE0cHU4VXJJMjgtY0w4cnNSMjFMdDg5U2NNUGloNTQxZVMxeWhGWFZWNzA0MjJUaEY3Q0lUSmFoVFpWaTQ2WTRZbzY0b3NBUWRBdnIwY3VBenZranJ6V3c?oc=5",
+    "fecha": "2026-12-22T17:01:04+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "3a423bee48aba58ca0b7d2112f80e6596490e5383142575d44cab9c1e5fe06ab",
+    "titulo": "ArcelorMittal : El Jefferies continua con su recomendación de compra",
+    "descripcion": "ArcelorMittal : El Jefferies continua con su recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDhZUjVTLVV3eHVCR0szN3RPb0RXU05scE9pU2tmMTdXNXRyTWo4b0xfYnBZSkowbmVyZl91aXk1bnZFbFhUMVBSZzNiWE5uakZHa1hJem4ydXdtbGVScndKQkY1d3Q1WnJtRmZzMzMyQ2NqREY5MTdEb0ZUQ0Q2MEx2VHI3SHhJSWpxU1NDNXNmalBlOHlNWnRNcVkzcm1MMDVsSTN0VDZOQ2NIMXNLYzRKamNRbUFxZWxfNHl3OA?oc=5",
+    "fecha": "2026-12-22T17:00:30+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "93005c229955f001690935de498f340987585d4d87fd08b6de8ab122856e58c5",
+    "titulo": "Damartex acuerda la venta de su filial Santéol a Grupo Sapio",
+    "descripcion": "Damartex acuerda la venta de su filial Santéol a Grupo Sapio",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWl6dHVmekVaUHlkdnNMTFRiZHZxWTI2NmdZN2REVEI0bHF3bDZSUkJGVVVoZ25Lc2gycFhvQjFGZUl1NGQtSHBwbzV2dEIzNU9FOVVtSHliVnBKSVdGaF9QSllaSzc0QW5BY3JIRGtnaFBBWjh5WV9yMGZhQUNrMU81blpGVWU5Z0VQRFJuSU42VUViZUJGN3RzWnJNdmZGalgtaDhvUlE2NHJ4WldSVDBFWWlxb0E?oc=5",
+    "fecha": "2026-12-22T16:53:05+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "a20addabc80305b2906369e17fc5bfce68391a64a4b63376cc7262a2c8b83d77",
+    "titulo": "Transcript : Siemens Healthineers AG - Special Call",
+    "descripcion": "Transcript : Siemens Healthineers AG - Special Call",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcWltV3BNQW0zRU5POE5SVUFwR3Fndk1ndjFSYTJlV0hQcTR1dkNVVjZLVFBpWmV3X2x3bHJaS1VKMVpfMUhUM21wZ0RNQXZNdmd1MEY3ekVHb3hhSWNrYUZ1MlhtcGhmS0x0cUozcWJ2M1h1UlpRSW85bER0Q1l2aVNpYlFhaHhfZUpYUVhEWHVaWXIyakRYWjJfMWdDT25FZXZmMEdvdDRmdEo3MU5zUE9GRHVPMU5iRVlKbkdGRW42bzZDRXdQWjhMMjRsdEFlamZCQVhPaWdqWmNjMERF?oc=5",
+    "fecha": "2026-12-22T16:50:35+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "216430062384c8190134ee31dfe0e3eeba13e4c8485f313ca9f08ae8e731bc21",
+    "titulo": "El principal índice suizo sube; las acciones de BKW se desploman",
+    "descripcion": "El principal índice suizo sube; las acciones de BKW se desploman",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlZlbmJsdUFjQnJZbmw5N3Vsc1BHWDAyWE9CQ082bVJ5cTBKYlhVaGZOZWxrTnlZakVsWDJod1ZfSk9zVDdhYXZBdmJ6X0dGcWs3WFpBTDJiODR5QlZHM1dGZVdwLWpULW1PRzZnb1pJc2VTcklkS25fUHZGb3BEY0ZiQ3c5UnlKOWR5ekpib25uV1V4SkVlRGZZRHUxTVIxOXdKYlN5UkE3OFhJU3Z0ak1DTXBYTFNKcWc?oc=5",
+    "fecha": "2026-12-22T16:50:19+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "f2eff5c656ea491ced8c2a479c58f9d4549609400265e64769a921602ef2687b",
+    "titulo": "QUALCOMM Incorporated : El Tigress Financial continua con un recomendación de compra",
+    "descripcion": "QUALCOMM Incorporated : El Tigress Financial continua con un recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR1Myazk5a2p4Rndvc0tGcHVyUmhnQjVJSFc5RDdxQ2xyVEpFSEpKRjg1WFAxcGRJRmc2MHE0bl9hN2o3YVAyZWNPZHVlb2Ewd0FiUVlLS2hCRm9fNnFLTXl5bGpZZXJfcFBBbUVqN1NiMjJfa3FvMThLZmRLZFlrNl9JckJPVGFVWERVRU9Ud255dEpBT05RNGhTV3BBS0JxSF9tUXZHTUxka2VqdnVUQkxXQWd6TjNjenkyN3gwOXhlQm1vSUpDSTBQdm5OZ1UxSFpacA?oc=5",
+    "fecha": "2026-12-22T16:00:33+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "0a2a24c6aa6b97cef84e5b332f07cd4e8bbd3cb002a03f3d1c3e38c146a92d36",
+    "titulo": "BKW rebaja sus previsiones de EBIT para el ejercicio",
+    "descripcion": "BKW rebaja sus previsiones de EBIT para el ejercicio",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUc2b2dMdFZFT09jZFY1MFJmYXcxQU1YR3Fmd3hIRkVFRDdaaDIzOHB1RUVrblhPdzFCSHRKTmNreG5GQVFUTDRxcGhvOVlFcTJJemZjN3BMN21HazdraElKNlZzTlN1V3NMS0UtN0ZYX1lWVVlFUXcwdzktdzc0Q1hWZW5XUGdjZWU4M2tiTjFhMUxLS1pKSlRFS2ZwaDROODBxNkRsQlNnV2Vz?oc=5",
+    "fecha": "2026-12-22T16:00:26+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "28f91a72e9c48dc71923ae890a4b0c10fda3bc7663f6e227b0e6f422aa7e260b",
+    "titulo": "Los datos de Reino Unido afianzan un cierre de año favorable",
+    "descripcion": "Los datos de Reino Unido afianzan un cierre de año favorable",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV1BfSWtNRnB0QVh6NmRMLUFFSGh5cEJsRFVNQXh1OUtTcHRUNWRmUjlfYzliY0ZoY1h6a3JFVElTd2FTdnFhZ3VUUHdmRlJQMW84ZkVkLWw2dDZsdnRCUHBIWnU3VHhCTGxkeTJSQ25iZzZJTmFLam94dkRGMzYtWnd3VE1TazJaeDBsN3hMa1IxWjRNSlpEdWI0SlZUSmprQW51cHlSdmFTeE5UMlNpaHE1dFNWcFE?oc=5",
+    "fecha": "2026-12-22T15:53:51+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "95bd6c9e772a0c79f6dd54846f8b22b493a0a9c60f27bf56c8b195c23397de1d",
+    "titulo": "Transcript : Surge Components, Inc. - Shareholder/Analyst Call",
+    "descripcion": "Transcript : Surge Components, Inc. - Shareholder/Analyst Call",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSG43WXR3VlRjdm1xN19BalZ4SVpBbEtnbTZHTzVEN1JORTcyeTNKbU5ZYV84Wms4dFpiaHFlXzlCT0R2MV81T0VtZzVIOFExRXJtM2x4ZUtJbUp5bHhYLVc3VHE5U25MTGViVjN1MW1HQkUxY3ZJOC1abE80MWNRZm16Qk5mVVB3NXE0U1FERXJ0Rk5BYmwwZDdQQi0yYnN2UThrV1IyTzUteFc2WXFGYWh4V1VvNXE4SHM1Vjg3MFRsSC1OOVc4VkVWc2h5bGNvYWJ5YkFuZGEwcVVIVTc5Z2tHcWRydnM2?oc=5",
+    "fecha": "2026-12-22T15:50:17+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "2517e981f154935f11bbf1d44f3e1967f92f621654c36c9db70713845b37782e",
+    "titulo": "Brian Roberts vende su participación en Versant al multimillonario Len Blavatnik",
+    "descripcion": "Brian Roberts vende su participación en Versant al multimillonario Len Blavatnik",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXFXRlNUYkhJa29YV0ZYc1B5Q3dOeGZzQjdsOTRnVmd4Q3diblg2VGZoT1FCc3B0eWYwazhIZVJ0UEtIYmNfUHp4X202TFhPTURIcm9NZzFRTGxZRTU2LTNvb21YT3dtUWVqNlF0ajlsS2dxcWdZMFM5RGZ1Z2taT1lRZXg3djJjdHlYZTNZUEd3ZXRFTEQ1RE10c0RnSU1CcFZsanJ3cGFpYlQ3RnlHTU1lZkE3bWs5VXJTYzFTdy1VYlRTeTVPczluX1l4RTA0Q0E?oc=5",
+    "fecha": "2026-12-22T15:27:34+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "cbde4b308352456a2c3ad74a5a5517fbf9118af3016626f9eca4efe77e096cbc",
+    "titulo": "UmweltBank: BaFin reduce las exigencias de capital total al 13,25%",
+    "descripcion": "UmweltBank: BaFin reduce las exigencias de capital total al 13,25%",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYVVieXFWN2VkMEQ2TWVybE9UVXVzdmtGelF5Y1VGakxLcEU5cDZCdEkxT2MzOHdMWDZydm9tdER1VkhQUTZDMjEwMnlxdFhSOFNSU2JGcllwMFNTOEhKbVc0aGNaRUliZkhsV1BCZlkxVXlKek9kVUllZ0N6cXZtLTBRUHgyQkRvVU1wblBIVkZtNmlPQTRmUExqMXg4YVJ4Q3V6Ui1JSVNtZE55T3EycG9wY2FVYkhoR1dyVQ?oc=5",
+    "fecha": "2026-12-22T15:23:15+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "d0c444253ee7b9820a1dfe97dd21b8d69d2b508d9c02c0fbab36e29332c3b6cd",
+    "titulo": "Friedrich Vorwerk se adjudica un contrato para la subestación de Wahle",
+    "descripcion": "Friedrich Vorwerk se adjudica un contrato para la subestación de Wahle",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTV9pSlpnR2pDYWVjNWlqZ0RRaWtrR0JuOHluWVhMeGNGeW1NOEdNY0p3M1BJakRFcUtJbXZQMzFXMzRZQzhtTEMxMTZCVXJsTFVrVE5vTzBwQVB5YmR3NTJYblBucjltblowZ20wT1hxU0cxdUJWRnZvSFBoTmgtRXZJaHZNOHVac3lpT2FuRGpzWURpTHRNSFhMN2ItLUVucjRUTnUwbmJRZHY2VGc2MzI1X3o5Wm5makJkR1FfWVRQdkNQ?oc=5",
+    "fecha": "2026-12-22T15:23:14+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "de229645cb2e522e27e953e150fb6b1f619f731cba411e98cb4b1a88db953789",
+    "titulo": "El Registro Mercantil sueco nombra un nuevo auditor para Fastator",
+    "descripcion": "El Registro Mercantil sueco nombra un nuevo auditor para Fastator",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXg3VnlmYjYwak5XTlcyWU1qMkU1bzk0MUJRY1R6alROMUwzRTNBanVaMVpQSGFUMUpSTzVMX2o0YUtoSlBlUWRyM2NQQzh1WkNkQWFMeUxURmNLZ1JMZWVSSnZXbkpFTWRSLS1tRGg4bHNlcUVUYkRpZXpzaXVvR3JpRmFKOUJVcE1YT0hmdDNaRTB3VUN2TUdLTHB0ZE9rcFRVV2h6b3dFNVJJNXZnR1RiRlgwbVFZN09kN2Zn?oc=5",
+    "fecha": "2026-12-22T15:07:14+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "aed632dd805a58c07760afe28081879f00ba28e187469d9d7b456e6f15d02249",
+    "titulo": "JM inicia la construcción de 93 viviendas en Uppsala",
+    "descripcion": "JM inicia la construcción de 93 viviendas en Uppsala",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFBXcS13LUkxSE56Y0dzZlE2RUY5SURNY3NsYktvdkhoMi11ZWk0WVNIVF9Zb2FSaHd5elhGUWRSYk5rZGFMdFUzRHZ2NUIydzNlMDJUc2hqWDliZ2IzWXJBNGZQMnlfZ3VadkN4YW5JZ2tuUi11ekpHa2RvcTZEbFl4aXlXZ2dfU29YS0l5MVV0Y3JXQ3lQdFNpYVVGR3RWd185MzIwWXE4czZy?oc=5",
+    "fecha": "2026-12-22T14:40:25+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "74104b128adfa97bf593002df810462aaff17021d85581bbdbb4abe53fdc40f7",
+    "titulo": "El TSX abre a la baja lastrado por los valores tecnológicos",
+    "descripcion": "El TSX abre a la baja lastrado por los valores tecnológicos",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYnNza1ZlQVdpUUR3dlJyZThDZTBqaXlTcW5WU1I1eWJjODlXb2MycGwtLS1Ybjc1R0dlVU9VZmZwM2tLeThZZmZ1OFNOTjEzVVQ3Vm1BQVVhaVh4cVp6a0Z4UjJDUFBUYURxX19EaVdIWUplOEl6dVR2d0Q2YkY0MHNnUjEzN0NMY0NoR1hFYXk0ZUVLUE1mTzlEYUJINms2ZWlCRkZGVlduVFZBODd0Q3Z4M1pJUQ?oc=5",
+    "fecha": "2026-12-22T14:35:16+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "e8d3a87c8b941fc4d268931f7db18a854efe26d2dd4fc3e8e33ca367956a5112",
+    "titulo": "Organismo chino de semiconductores pide contramedidas tras decisión de EEUU",
+    "descripcion": "Organismo chino de semiconductores pide contramedidas tras decisión de EEUU",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGVCR1FKM1l4bUptUGYtRnVVanZFUDJ6UU5jTzVaeGl1UC11a2NodVhqUk85eUpjbGlVZU5TajdTU0xGVWU2RmN5bHF3U3lpNmhWNnVkOWJpdF8xUVlaTlhLSklXRWlMSHYtRllvcXhkcUItN01KTXVOVXlDbFJaOXdDNTh2V2J3YnFHOHNFNUt4enM0REhFdHlia0RLTWJxY3NLWm52QkJLajE3dGRXQVRKOGpYTU1LenE2cDVZZ09JVFNudFFfVXNEaw?oc=5",
+    "fecha": "2026-12-22T14:27:22+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "dac48126d3fd894db70b69b529f8dc34f2bbc6d19ac0c888f49aa8d9697de118",
+    "titulo": "Neighborhood Intelligence nombra a Walker como director financiero",
+    "descripcion": "Neighborhood Intelligence nombra a Walker como director financiero",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZnbWh3SjJBXzFxVEM2WVFIUFhZdmxqUFlFV2hwenBZUGwwX191R2JNWEV4Zk5wazg0T25sV0dRLTNDcVEyMXNUektsTDVHVnVtV2t6bmlvemc1ZjhJT0lUaHJ5YkNnQnQzM0hraDEwcEZNVWVILVh2XzhfTDZEN2tSdkllYkNsZzd2Q1lBVEtieUZnWEZMRlhkTk5SUFc5cVBpM0pMRW94bnc2dk5wSVdfTzlXaVdCcERnR2Vvaw?oc=5",
+    "fecha": "2026-12-22T14:18:12+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "e5923da3b0c85925235d71a7bcf3801624a0538749eeff1463a0f628a85bd631",
+    "titulo": "Affärsvärlden prevé que prospere la opa sobre Westpay",
+    "descripcion": "Affärsvärlden prevé que prospere la opa sobre Westpay",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNak05ZTNLT0paWHdzYmpTQUduakVIMVNGanREQmRENWw3NjdqQ3UzQVh2TVJvaVhqeVMyQ3pEeEdmVXNuNTA0a1F0XzFwa3hpNElHVWkzTFlHM0VPX2NSQTFDWnNueTdYbTdEZDFGejVfNUlmR0VVZmFFN3JnalFUVnc2c3g0M1NPa2diTUpacTNUcU1mX0stVHZfT3VLRXJKcUhpQzY4MGMxb195c0E?oc=5",
+    "fecha": "2026-12-22T14:17:17+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "cc228e1d04c627aa83085ea3a526dd215eda6143377518b478246e5a07d382f9",
+    "titulo": "Vaudoise Assurances sufre un robo de datos personales tras un ciberataque",
+    "descripcion": "Vaudoise Assurances sufre un robo de datos personales tras un ciberataque",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkE1VElGS1ZpVTF5Q2dYM3JpbThNYU9lV0oxN3ZZeXNwMzA0T08temcxRHM0RWNrZFFjWGxiUG9WcGVIS2pSdUE0dExuaHJib3duOF9zd2VqbWZMYmhyR2FFWUdadE4zNXBhc1lkYll5VDVLZm1SdUFKYU1RVWI2MkRaejAydkU5T2otVFJhSEoxSTlFbVFlVkRpTFpZQ0toVE1xRVVEUUh0Rng1WndEalNVVl9VSlZhNFN2SVlCYzVfWkNsU1BNcQ?oc=5",
+    "fecha": "2026-12-22T14:13:04+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "c06b50363ab7303dd72ef19e30bd39d4e6a9922b25eb4432c1f0ad4588d1c60e",
+    "titulo": "Beiersdorf : Bernstein da una recomendación neutral",
+    "descripcion": "Beiersdorf : Bernstein da una recomendación neutral",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaE8tR3d6NlN4MzNhclotb0txb3ZkQjRxVjRhTXhURVB1Zk1pWVNmZ3hQeHdyaHllNWR2RDNEX2F3a2g3TzNvdVZuTjF2S2JSWkdPSkRMb1lENkN2WWtodUxlT1ZWVndIRWFEUjFVYUszYm8tcU1raG5mOWNrbFo3dGt6SXYzMmdOa214cnlTYmRqd1R6Y2hCcXRwcWViLUFJZUVtSjZDczE?oc=5",
+    "fecha": "2026-12-22T14:12:30+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "0bd49800e860eaca8076d262232209b62116186ec15dad454522fa31a9ad8995",
+    "titulo": "AllianzGI: 'El oro, una protección contra las sanciones'",
+    "descripcion": "AllianzGI: 'El oro, una protección contra las sanciones'",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTdwYkdiNTNXX04wV0RzQ3JhSjVzTmZ6U2x1bE5NVU1mMHZjS09XZXJubE1LYmtWbTRsNDBkVnV6bU1GT0hyN3h4LVRTVnlqM0ZzQnVwYWNobjZ6eTZqR2pRdnBQcGZhSVd4dk9aMFl3TVozRFZwRGt6aGFhTTVMNTVkeGswT3lZRXJ2WlhvRkYzZFYyVk02N1ZLZzhyM3d2MDUzTTdnRm00RzBI?oc=5",
+    "fecha": "2026-12-22T14:12:26+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "2804e303f9af419c090d4323c3afac9a3af455abd08b87a11878d6ceed660307",
+    "titulo": "Intuitive Machines, Inc. : BofA Securities mantiene una recomendación de venta",
+    "descripcion": "Intuitive Machines, Inc. : BofA Securities mantiene una recomendación de venta",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONHVsaGgtVUpVZGN1SVVtZXlmM3d4YUxyRU05V0duLUx6N0VucjJ1VjRZeXp2dmxrZ1IyUy1CNFVQMnVmUmtyNUhFRjg4V1pheVRfRlV6dDkwNWZ4eUVRM2lubjc3SGlMR05IaHRsMzM1aGlQYU4yRnU4Y2xsXzc2ME5Fd0t0b0xKcnBWNzRXekJWa2hWeENVeE1ZV1BiV19MVUx3dm5LWEJfU21FVWNyZllCc20wZkJYUWJZREZIaVo4VTZtMkxyeUZ3?oc=5",
+    "fecha": "2026-12-22T14:08:21+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "fa819a3c5347be19e2f6cfe88418f57fa1a029b20d9148c61b1f3808f5032fb3",
+    "titulo": "Rocket Lab Corporation : recomendación de compra de BofA Securities",
+    "descripcion": "Rocket Lab Corporation : recomendación de compra de BofA Securities",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzBMMWREX2dJTXpjSWJ6dlVDS1c1dUxqdTJtSzZOcFAwbXJKbUJKZ3hpaEZwZ2ZzOTBUU0Z3cURsTjkxVHYtUUZnc1dQLWVPQkdJRkxobTVqRFQ1bGg0bkl6Nm9XYnl6bjlZUGkyM21GcDZOUkVvTWlNMHZ3SzdSYTlJd3VBR1pHazRhNUpORHoweW5mOE5fS3E5ZlJBN0hVSW1oMjJ5aFlYVU41cmRTa1dUTFBpeHd3NXJBc05B?oc=5",
+    "fecha": "2026-12-22T14:07:28+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "5a8476d078380000f3446f63332fb12e1d9a0025c930ec660c3adfb45310dae0",
+    "titulo": "PVA TePla AG: recorte del beneficio por acción (2026: -13,6%, 2027: -3,0%)",
+    "descripcion": "PVA TePla AG: recorte del beneficio por acción (2026: -13,6%, 2027: -3,0%)",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjNLRnF3bE5RSmt2cEtpemZBcnFuY3ZhaVh6ckNNZGQ1WHQ0ZDZOYXFOcHh1Nld0MXprOXlyWmJYOWw2azJSNEpPNEw3N0pQNzlBUmViUzA3SVdBeG9XSnRxc0UyV3FuVHNZYzV3aVQ5ZTcxVzU0Z3JzcjhtTk9wWTlCU1NOVlZxTmZ3ZWNNYTNrbUV5M0NWc2ZGX3Y4VUZIWWUwUjBMMExXOWNXMU5xcjZBQm1wQkhOZFlfS3RB?oc=5",
+    "fecha": "2026-12-22T14:06:21+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "ca927b19b29e69b02265973921ebbbcd62bcb94923cd0ce03cb25bff053bdf4b",
+    "titulo": "Balder y Peab ponen fin a su empresa conjunta",
+    "descripcion": "Balder y Peab ponen fin a su empresa conjunta",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZmNQRjRjUGFFNzZxVi02eTFROGxnLXRjaGppSkttampaM0l6bEw4aV9RQUJQWUNYdXhlT2xTbzRZWXFiQ1Rxd2RQcmN3YXhONDdGQnh0Zl9CVDkwWHBnaGY1eGN2Q0dfZVFlbVBRbG1hNFFLOFhkQUJQelFtRGRUeU1xVnd6cEwtQ1FUX2pkOGV2b01vQ3otWlVvUm1mM0hNMDFN?oc=5",
+    "fecha": "2026-12-22T14:05:26+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "fd3cf55169dd2dcae5f2515bf1298a514158221e42e75732c1dfd51027eea869",
+    "titulo": "WashTec AG : AlsterResearch da una recomendación de compra",
+    "descripcion": "WashTec AG : AlsterResearch da una recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkpnd0xCQjR0OFF5NXVVbnVFQ0Z3WThBcmIwWXJJTnJFclJ4Q3R5ZWJSdmhqMjZDMGVtd2U1aWNsQV9jLTNrckJRczI3OTBRaGlUcWU1dEZwaVZGVnZTTi1aZU5PVGhYamJMLUc1eWpaZnNKckJKZzlfNy1DeTZVaVZCYl9KYmdMMDJYYTFlZFM5UjByalRDUzNHbDV4SXU3STZTeUhRSjBKSGtTSXVydV9B?oc=5",
+    "fecha": "2026-12-22T14:04:31+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "f7c11b7f173c2ab8c57d51336dff0d1b3c024ec998c8bab2a8ed47234c57899a",
+    "titulo": "Access Industries comprará la participación de Brian Roberts en Versant Media",
+    "descripcion": "Access Industries comprará la participación de Brian Roberts en Versant Media",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbXdrTXF4WFY5TllUb1ZUbWI1NjROckp5X3J1SE5tVnJQbU1HMTM4b2dZU1E0d21HUzdlbXJCVXdwNXZwZUxscl9ERG5vNTJYV0hsNzk1ZXR5X1MzdUZ6d09hLTZwOE5qNHQ3ekVweHhDQUwxNzlxVzhqZTNkY1JKUV9ZVXlPY0hWWmliVi1NbGsyNS1mcWEzNWFocnFkS0dVdUU0cVRHYTFhNW9iZ214My1PNzNPRWRRcy1Cc1lhLTRlbnBpelA3WEFST2w?oc=5",
+    "fecha": "2026-12-22T14:00:33+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "1a18b7df635f6f95f8ad75dc76c4516fb517762df15b2070c732db4d43f2b927",
+    "titulo": "Calambrazo de esta compañía del Continuo español en resistencias",
+    "descripcion": "Calambrazo de esta compañía del Continuo español en resistencias",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem95WW5WZjdQWlQwdlMwZ210S3UzbzE3Mk5HWkFHaG1wd2Z4NXBORUNBSThUWk9vR1JJVnp2dnlEcG5QNlpuUS1wR19RUGJpcW9VTVE4b2NPNTB6VzItUHFGeDRkLVpQRkV1dVFVbTg3LWJGUHRja0tla0xEdmpGdFRhYllPdmZwV09IUEIwbXk0TUNzVGk2ZGh6Y2I1VzVHR0FHdGo5WF9jdDU3U0V5dXV5blI0TC1HWm5Z?oc=5",
+    "fecha": "2026-12-22T13:56:15+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "01fbf9e23e11eabd0cbf79fcb07ca2f6e674b772071151624fb4372c5ac49036",
+    "titulo": "Bombardier revisa a la baja sus previsiones para 2026",
+    "descripcion": "Bombardier revisa a la baja sus previsiones para 2026",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaW5QZlptMmdCUGVVZjdyZEpoOFlhdnlyRFRHOUlVRHRmT2hiQ29lcGUteXdULWFoUkVmSFVPN3ZpdUR6c1JBSlpoc0RNQTQzQ2JWV0gwcVgxaXpuY0I5SEtwMFNGMmNPRkdqSVF1cmRTMnpOakYwbGdnZk1SQklUeS1LVGpZa0phNUJuOTFGNVVfYTNJS3RMT05YT3VCdEVMeHRZOGxKeUQxMVB2QXc?oc=5",
+    "fecha": "2026-12-22T13:50:23+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "fc695624368f127142bd61b846c5595b649323a1346c5490e4f4db58be8af728",
+    "titulo": "Stendörren adquiere un inmueble de industria ligera en Finlandia",
+    "descripcion": "Stendörren adquiere un inmueble de industria ligera en Finlandia",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTW1ONEVuRzZrSVJsODE5ZU8xd2xxQ1hhMzUxcUFlSUY3YktLTnRFNllrcUZfZ2UxamFlVlZGSzd5bnJRYm90REZ4X2RHNVlQVE9hTnExWVZNQTZHSkYtOG5QQ3hBcTRobVM1SXhpZFo0U25SUFVGVkdSNVo1d0YxRDdLM1hqNnE1S2JTVk11U1N1emJxdEEwRm9wOVRmX0VWUXc3SHUwMHI4Mldxcnl0ZklZMWlhSDNVLThscw?oc=5",
+    "fecha": "2026-12-22T13:35:12+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "263090e73425a983dd12c5e61b7c24556eaf12ea8e5e671c6819e0ecf28cb67a",
+    "titulo": "AXA : UBS mantiene su recomendación de compra",
+    "descripcion": "AXA : UBS mantiene su recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEVFY29SeFo4TnZpbVpzU2YxU3A1WUgybTFTRXY0T2k0a3ozemsxT1Y4ckNYdGpuX1d2MlVOdkN3MVozanRodUtJOUNnaE9DSmowUDZnY0Z6NnFFcWFISUR1TWFXVXBTMGJzanFWTnVhSS1uNWdRY09RcFpNVHNlUVh3Rjl2YUMyZDgxN205X21lRDNxTzc5NXcxemhPZzVt?oc=5",
+    "fecha": "2026-12-22T13:14:28+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "6a5b26b558b8aafdf6470642ddf4e567cb614fe15e7fa9762fac18ca677611d0",
+    "titulo": "Técnicas Reunidas obtiene la certificación AENOR de gestión de información BIM",
+    "descripcion": "Técnicas Reunidas obtiene la certificación AENOR de gestión de información BIM",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2FOckN3Y3hyVzNxV3kxLURvZ3dEc2NfTWpLcE4xdGk3YzVMaFY0Y051ODEwcnRvZkVsck9KczNHUWZBV2Z1MDZpZ0EtdEhERXNLa05EeG5IMGxNMElfcUxoNXVkVHJPWEtnYzVUVjdQWndlMDRqVnJTSzdiLWpUWHdkN2RHTnR2VHQ5cTBBMG1yZmdhMDQ5b0xnSmg4NlBLejRoWW5weHVyWjJpSWx5bExVNEFaNnI4dWR6d3NZYURVS3FteWxId29famtLSmM?oc=5",
+    "fecha": "2026-12-22T13:13:05+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "5c86afe451ac10d74a7bdece30c7b6960054b265a17888c15f95c1702e32c1a8",
+    "titulo": "Merck y Moderna obtienen una revisión prioritaria en melanoma",
+    "descripcion": "Merck y Moderna obtienen una revisión prioritaria en melanoma",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXJrTTZGNk9FcTBjTFhtRHE5TWNKVmRYVGFIVGV0NkxEVkNKX1podUtudjZfLUNfN1hxNjNHd3c4bUlSSFkyNDlKczh6NWhPYmtTUld5M3hxVFpxajJ6OEhfaVE4UTdMWXNHRHJQOWE0OU5MelJ1VHR3aDZVR0Z3MlpMOThBeDYtdkNpOW5vc1dKZ0h6LW1xcldQU3RZNU5IUUNwcTI3XzR3NTBXN3NRbE4tbjU5ZlZX?oc=5",
+    "fecha": "2026-12-22T13:09:21+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "619043d1fb725e44027bc3d0eae69478d62540e851c5dc050cbc146823f7b092",
+    "titulo": "Glaukos Corporation : recomendación de compra de Stifel Nicolaus",
+    "descripcion": "Glaukos Corporation : recomendación de compra de Stifel Nicolaus",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjEzbzY4M2dXN3ZHV3VMY3I1SUxmZmxXZzJOcmt3TjBCWEVZOVNrR2VKUEhJVVhKQVd0MS14REd0ZlQyMWU2R3ZCcEFIY3hJQmt5MjNrSXJmVzRLX3pyTnBXTGNwZlhSdm1ER1VGY2N3VC0xbkZTSXd0Q1haaF9OalVveUZRRXJqcDBwYUJ5NGpJWWxFMGVQMkZhUWNJTHd6TXpmdDMxbk15RHJ4Sk5zelJVcG0ySDFLRWc?oc=5",
+    "fecha": "2026-12-22T13:04:49+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "f51199973a16ca6196e4c10f9db040b1403d42b7e2aa97d7d07e1a602169721a",
+    "titulo": "Johnson & Johnson : Stifel Nicolaus mantiene su recomendación de compra",
+    "descripcion": "Johnson & Johnson : Stifel Nicolaus mantiene su recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTUdiNUwydjh1OVdDRHlhSWZUcWZhcFE5SHVWUzF5VkhmQ2xJa2RnbnduYmxaRFFnNWh0dGpPeXhLOWgzcEVmX3paZHhBU01seEFKVWlvUWJ2MXk3dFM3ZDBQek95c2FuMlVmQUdpT2pYamVCMmtSLTJIYVY1RWM4Y3VobmN6WmZXRlQ5V3F4ZjBoNjFjWWZFaE5kV3UySnZFdVRnV2VqQldJanZXT0o1SEZBemowOGlsQzQ4TWR2XzQ?oc=5",
+    "fecha": "2026-12-22T13:04:16+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "c8c909f769b53d1eb507bae238eebd1d0345d9117ba8d0aaae858420f7d45eca",
+    "titulo": "Oportun Financial Corporation : B. Riley mantiene una recomendación de compra.",
+    "descripcion": "Oportun Financial Corporation : B. Riley mantiene una recomendación de compra.",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSWhLSzA3eF9Id0lXSjdjTllfOHpfdGpJbmVONFVsaVQ1WldiTEM4VU9BdE9scE1WNFRLT2VZZDkycjFaNHVPMFZxdU5nUmJtVnphYk9rWU8ya2gwSFp1M2VmNXBqdHAzRVBvS05oX1pCckJUU05ZWlkyWDJNeURfbHlyalU3NDVaRXFMYkpZYW16WkVIOF8yQjdqUU5Sd2wzMFNjdjlPVVhpV053czJUVExYNnpaeEpzM1M4eGQzNkNScTB0WGoybFBB?oc=5",
+    "fecha": "2026-12-22T13:03:40+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "00857f99b341deecc9ccb5ef87469316c32cb88392cf7e18950c99ca313fa03f",
+    "titulo": "RF Industries, Ltd. : recomendación de compra de B. Riley",
+    "descripcion": "RF Industries, Ltd. : recomendación de compra de B. Riley",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUl6YmhIOFVMWmZ5UkNaT2FSMEQtcUFCTU1PWnZoX0lsUzVBZU4yMTIwYXF5aUVFZ3J1Sy1MOWcycHF2RTZTclFLekRPbDczbUE4c0lzcHRzNW9hT2FwbGNibEFFR1QwRFRIWWZjX3B0T25ZMnR1V01Ic1FuSktNRmVWVGFqVmVYWkZsTTJIWjhMTGpIc0RVWVlCN1RGaWdLdmpMbWpyd2JnT09x?oc=5",
+    "fecha": "2026-12-22T13:03:01+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "66e9fb89eb3a2c67aa5ae7b03221085d91d07746220191c04996330e1f3e72ad",
+    "titulo": "Chubb Limited : Raymond James reitera su recomendación de compra",
+    "descripcion": "Chubb Limited : Raymond James reitera su recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1ZLSVU0eDlCRjNfVmdSbFJMWVFpYTNEV2hKOGcxMmxPZmRieGZqdklhZlNJUFIzMEI5UlZKVjlYUmR4WHJzRnV2RlhtVURMNFVIeWxRYkRUbnBxS3NVejVaM0hUSjgtbWo1dWdYaHRSX1Z3ZXBKcTNxb0tyRkhLOEV4ZmFMSHUzXzVSZUxyM1dLclNYTDRBMW9abjNVbXNfbzhjTUZKY1JQa2V0aEJvQjU3dnBkckp6YVE?oc=5",
+    "fecha": "2026-12-22T13:02:02+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "8c7ef5a8c2f7bc04158c936f2b4dbc3a80a81317b6e393f0f5a5220660b1a382",
+    "titulo": "Brown & Brown, Inc. : Raymond James es menos optimista",
+    "descripcion": "Brown & Brown, Inc. : Raymond James es menos optimista",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWplVW1xNnBkZ1Z2VWJTV0xPMEZtSlI4bkRVc3V3dzlwRVFZbGdBd0FnaHJ0VVVJLURfVzU0Q3Q2QjFhckFKZE1PeVJxb2x0THFaRDR2YlZDdkZtVDFEd19XVDBNc3phemVkX0lJemNIdHpoekUzLW84QzZ5Z1E1akx4U2VMVkFuaEFxX1QxZ2kwbW1fYWE2MjdHZWw5Rm9FTEtZV3d0QQ?oc=5",
+    "fecha": "2026-12-22T13:01:56+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "7c6063014940ef96f6e2643aeeddbdb091ef6272236a7cb938e5b9a18099ecad",
+    "titulo": "Un MATCH cuesta arriba para los valores de semiconductores en Europa",
+    "descripcion": "Un MATCH cuesta arriba para los valores de semiconductores en Europa",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPek9LX0pSU3Q3Q283NE9TR1A0UnJfODVTZjZTU1dwb0ZkTXhUbGRhYklNdDBuQ1B0SWZyRXF1a3A2R2JFRWx3RS0xNDdRanZ3UEZOX3QyVGQxdlJxcU1mc05PMWo0ZU5kODRpZXQ0VjU0RWxfUFBtTUhMaG1TME5oUExWNzdxS2xyQ1NQU3dLNm82YzNHcENzSnVITjJlWFA2TmZkVXcxd3IyejhzRmpDU1lOU1lHMlRRM1lRQUo0bzVFZw?oc=5",
+    "fecha": "2026-12-22T12:27:16+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "6d1bfb8ee7f16966e09782b1c989a20fc64bb36af55798d954c9fad6d86fe7e9",
+    "titulo": "Lam Research Corporation : Mizuho Securities mantiene una recomendación de compra.",
+    "descripcion": "Lam Research Corporation : Mizuho Securities mantiene una recomendación de compra.",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ3FIbFkxMTY2TXVjaU9oTHJUQkRwTy1PMkNVMHVMWVJPcDR3Qnl5RmtsalVnVnlpOWl4R1dLVEhEY2IzeXR0Z21PZHdTTWtjUy1VMlBtMm1fdjBPWmxwLTNxb1hNaWJyQjFEQ01ZekFnenJIM29vc0JJcFRmdzRjZDhGbnFHNzFoVFh2R0NtRVpqMGF6TG1zb0RCRWFVRTRmQ2x3TnVWNC1iUVJxSDktTzZOTXR5RXpQOTdNak1CbnNJZWdYVm9EU3RISjlsUTda?oc=5",
+    "fecha": "2026-12-22T12:05:12+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "1416067bf83fc7fc09b06183f07023d7d63d68f480b640a251b27968ebe4e3b5",
+    "titulo": "JM vende suelo urbanizado en Uppsala por 55 millones SEK",
+    "descripcion": "JM vende suelo urbanizado en Uppsala por 55 millones SEK",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRk45RXVyYWlQd0h5b2pkYS1udXA4Q3FFN2JwRUl0NzREby00MjhDVWhvV2ZkaXFBMDJaSWRkTTltVU1yV2VWTGowdTZGYWNnNUl2WjhGdEI3VmowUVNEamtCcko0SGFRLW9ncHJzZFFWYU9NZmd2MUVvZHVWazVqQmRyQTFvbXdiRnZsajJsWlk4SzQ2X0RPYVVPdm5TWFRic2VuQWxfZWkza2M4ejQ5RDlR?oc=5",
+    "fecha": "2026-12-22T12:04:17+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "a549b6e864cb9821dd61706ff6e25ee661e590514e6498738068fee9eb206d72",
+    "titulo": "El petróleo suizo existe, solo que nunca ha visto los Alpes",
+    "descripcion": "El petróleo suizo existe, solo que nunca ha visto los Alpes",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjhzckNvS2tEQ1VvaEc0QnBYcHR0MDZWdkVPZEpkbG14QmZrYWpUS1VPNEhiRnBHbWZVTXg2YWFpa3M0V09xdlBUNTVLVG56Xzctek9YMkg2QVBnTlcyZUp0czRkX3U2VC1BM1BmZmpRVGgzdXp1MmstR09fQmRjMlpXT2JKMldua0gyVDVIS3k1cXhCNkJtYVlwZ0EtN0JIMFVKRnA5c2pQTnExUTJHa2JoZ1E?oc=5",
+    "fecha": "2026-12-22T12:01:21+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "3f289664504b9557dc9123e582b452ed775b2cbecdf7cc534554ce94f394ecc6",
+    "titulo": "Coinbase Global, Inc. : Keefe Bruyette & Woods da una recomendación neutral",
+    "descripcion": "Coinbase Global, Inc. : Keefe Bruyette & Woods da una recomendación neutral",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjN5MlF5eWdUNmJ1YlhrcTlRd1FqMkNmVFFBNVc2R2lGZlBMX0ZvTGN2bDR5eUhxWmpKbHdBQl9taWJrYjNYUWJ0TEpaaGhYcEhEV2EwakQtYS16d0pLMmdzRzRyZjF1QTBrQ3pWMHJuT3FrMnlqZGI3LU81ZW5aR2NfamI5d0hBTFJtbzFobjVHRkRTX281Z0liaUxxVWRESVBqVExpc3JBTDU0WU9vTTFLU2FXU01iSzNVN3lZZUJpbk0?oc=5",
+    "fecha": "2026-12-22T12:01:15+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "990b8e2b5d90f633706b2c420d25f603045dc659ee7df8c2ec976679137a775f",
+    "titulo": "Eni: Enilive completa la adquisición de OIL! Tankstellen a Prax Limited",
+    "descripcion": "Eni: Enilive completa la adquisición de OIL! Tankstellen a Prax Limited",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORGtOVkd1LWU1WlQ1T3dGS2hoRWptOWNyM2ZrMGNYOUhxcG9lT3ZZTHZwc1o2ODFMRWtUQ0MzVjc0TGt3VGN6WDFrcFBBWkRsWFRubG44RXZGS0MwemFjQXBDSzFKb19yZW5DVVE4RDQ3MHRfYk91WWo1WUZCa1pLUy1oOVJCMGNKdjFzTVdfY1JfZkg0RHdDYmF4VWU0TFVqbUFsTXRfUWZ3bDF2bjZreUtkc1c1Ty03MFNfT2hGY3hHdU0?oc=5",
+    "fecha": "2026-12-22T11:43:04+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "42a527274acf8cffe34ba7c6fa875c95340ecd700425ae302f04c2ebc36d1cad",
+    "titulo": "Sveafastigheter vende un proyecto en Täby por 107 millones SEK",
+    "descripcion": "Sveafastigheter vende un proyecto en Täby por 107 millones SEK",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEhVRVhJRHlJZDN3akl1ODh2OUNkbzNtOU9mZXM1WjA2emQxZ1JMd0NPTkRQb0NjRDNpOGxONjEzSE8wSDVFbkRXcDdobXk2c2hfWjBPTDZZQWMtcUhTcks3bnhDRC1oMWtPd0twTV9qOU5iWmt5eW1jc0hfYTBWai1YYXF4RFpxVjJoenh6ZjV1VlhybDluVXgtQlJYQ1I2Rm9KUDhENVFsd3RKaV9FXzZUaHVHMFpTb0E?oc=5",
+    "fecha": "2026-12-22T11:31:21+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "2fb23dcec7ad58f633f26d98cb9cb19bbcea29186b0c0c5d544401bd6d2cc14f",
     "titulo": "Credito Emiliano acuerda comprar una participación de control en BdM Banca a Mediocredito Centrale, lo que valora el 100% de la entidad en 450 millones EUR",
     "descripcion": "Credito Emiliano acuerda comprar una participación de control en BdM Banca a Mediocredito Centrale, lo que valora el 100% de la entidad en 450 millones EUR",
@@ -8,11 +568,51 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "bae2e1274fb0e96e477809758c9c29cad1e41526e4d839b5f48a845eceef203f",
+    "titulo": "Kymera Therapeutics, Inc. : recomendación de compra de Truist Securities",
+    "descripcion": "Kymera Therapeutics, Inc. : recomendación de compra de Truist Securities",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONmxacEw1N2N4YVhHUkhZZVpDcWg1NjdzLVNWWXVRakZzcVFiOEM5QTlpRk1iMG1EVGhDN01hcGVVN05SMVZqdE14T3k3aG9iZnpzRjg5R1YyMHk1XzZobnZLNE12QmVVRXV3cXlZNzY1MlJYTE4tb0FncmMzaUJlTEtBdjRadnd6SVFfTWJILXdPaDRQcGxNckw1Smt3Ynltd2FkVWFldXdJX3FoOG0yZTAtb0YyZ3JyeEZmN3hZVGQwQQ?oc=5",
+    "fecha": "2026-12-22T11:04:32+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "24a7833c21c6fc427a62096541d230167c0c5f55b11aa28732e124e87b9c8b08",
+    "titulo": "CF Industries Holdings, Inc. : Bernstein da una recomendación de compra",
+    "descripcion": "CF Industries Holdings, Inc. : Bernstein da una recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYlp2VVhJWHBaamMwYXpveXNuclI5SE00SVRzZHV0cFprQmc3MnkxUS0tSDBhZ1JHNm9OV3QzR3NvQlN3WU8xanA4SUpZU19XYW1oWHA3TmRJZjNXTlNoOTl1eEpEZEtXeEtjLVVrV3JCYzF4cFU2MUltTW9wb2w3STNocHY5REZOMmxmSi1mdF9MaDV5Q3JMUGZORjE0RjhZV21SOHN4NUFrVmRxejlzeDRLc3V3M2tGYnh0YWhIQS0?oc=5",
+    "fecha": "2026-12-22T11:03:49+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "0e66dcc09db5608c8865a4056ea6471ef633f442098c92747df2c0525edc114c",
     "titulo": "SLB N.V. : Barclays tiene una opinión positiva",
     "descripcion": "SLB N.V. : Barclays tiene una opinión positiva",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamJOUkZGWk9KSWpSc0xiZnh5OFk0TkZjSndCbEhvMlZqaEs1WEZnNlNaTE92ZUE3d1VaWFp4Z3JCSDFJWGZTVG15akFNaGNEYmdNYkhReFFxc0NWNHdkUUc0a3ZONWhWWEVISWtLaUR5UFVIM3NDcnp2VzhvNkJWdFpBUFpPVDlhLWNhVEtqMTZqUTVIT1I1VVRiQU5pV3gw?oc=5",
     "fecha": "2026-12-22T11:03:23+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "f50d47f1250e0f035fa8b65badc2279560c367a756d60f1288a74297cbdef9f3",
+    "titulo": "Incyte Corporation : Actualizado a compra por Canaccord Genuity",
+    "descripcion": "Incyte Corporation : Actualizado a compra por Canaccord Genuity",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazNJN1dULW5KYmR0cVd0aFA2eXg0RmtRRFdWZUNvVEozZjFEZkhmNzEzTU1yUmtBWHZ3Mlc3WGVCSC0zNjVSMnNnRmZUMjN3Z1Q2R3l1MV91NzROcTBKaDRnVTQ5MFMyMXBwT19zcDdUbGNmbmJLQWtuQXk5b0FhNk5MTkhtR2NDRmlHSGdMeVpXS3hWTzNkUlBSV1BlaG5Ld0RoSGxacHVxRlFXVWxSMXFoMGR0dlgw?oc=5",
+    "fecha": "2026-12-22T11:02:48+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "879bfe15820351f14913fbbbb306e277dae3cdff94fab7987fe6b71330488454",
+    "titulo": "Insulet Corporation : Actualizado a vender por Mizuho Securities",
+    "descripcion": "Insulet Corporation : Actualizado a vender por Mizuho Securities",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMUNhcFBTQmhBS0lueENIQW1DSkhMZ3MwV1ppdjRUR0NkWVVqcFJVNHIyOWJlS1NEdjBUd24xWVE0TTdaX0kzOC1GMmU2Nmk5djBHQjcwTk56bnVXekJQMkpCVFlvRndzcE81ME1Pc3E1UFFnQ3VNN1lpN3hxSURvUExQR2o2MjB1Z1NzVlp5MlVCOWxtVjVkTWlZZlVxWG81clZoY3dKNURfVFJTSlg5aHZsSEdqY0tDbUE?oc=5",
+    "fecha": "2026-12-22T11:02:20+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "dbd83210c4990458da901493a0de9144f82d3a19864c63cf2434bab828f133f3",
+    "titulo": "Zelenski nombra nuevos embajadores en una amplia remodelación diplomática",
+    "descripcion": "Zelenski nombra nuevos embajadores en una amplia remodelación diplomática",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXo0NzhOcnhsM2J6X0tOMXQwVzU5dWxodFpWUmVnYjZ3eGtTNGlKeVBBVVZiR3JJMkxIbTVrcUQzZ3hYUXAyOFZ5ci1OT1pCSVpBUE5iaUFjUHRBTjYzMjl6eWJEV3E1cjhhd0VmQm1oNXJrbVNJM0dVZ19BOWYySk1KdnBuR0V6c290a3h2bjEwZjhjUUpxRU41eXdWc2o4QjFTN0hqWUwxWkhDT24wdWJSbF9UbnI3c1JZal9fd3FwNEtxSXNLZQ?oc=5",
+    "fecha": "2026-12-22T10:55:14+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -101,6 +701,14 @@
     "descripcion": "NCC vende terrenos en Solna a Magnolia Bostad por 400 millones SEK",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVA5cDg4endyMkRfam5CRVYzaXFfTFVlWmlGbDQxNldhbDM3ODZodjlja1l2dXdXRUg1QXEyVE1vSlBUY0VteVhUY3JNV1AtWEZhallselJfREVYZXN4RjNDVFg3Ulo3ZWc4MXZVZHF4QzJiWnJVaWNDSTIyVXhQVWIzTm5HbzJBUHpoR0RSN29VMW5Pa0M1WTFRdWN6OG0wOWpqRk8weHBEeDNpbklYWEhyMlpENEFOOTZkZEJVUQ?oc=5",
     "fecha": "2026-12-22T10:04:20+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "332cbdd8f4ab3a3503a20e748d07043e2b836039e8726013c55e9623e46716e2",
+    "titulo": "El sector financiero mundial hace frente a una oleada de ciberataques",
+    "descripcion": "El sector financiero mundial hace frente a una oleada de ciberataques",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmQ4MzZqMEhDNV92MlBmOUlWck9yeUxkc0xyazFRcDdZTXBNdHNzc3FaQ20wM2wtblVkT0dYZW04QmpiTWpwVFQ3c2lhX1FsZlZhSFFaQ2FoQW5KYlUtU1h3RVc3U0RUU1V5Y0dhUmVIc2dCMV9ZcFZjLUNMVm1FWFNNVmxSYWZfVGJfWkQ5a2JJZVZZclNyV1RsUllfRjNsOGdBMW1aR1ZuYUNFbE1FWllKYzRMNlVwdGN4UjVTZmdSaW8?oc=5",
+    "fecha": "2026-12-22T09:53:47+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -269,6 +877,14 @@
     "descripcion": "Safran adquirirá la estadounidense Triumph Geared Solutions por 570 millones USD",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcGoyODdYWXdRbTRoQV9ldUZRcVk1a0h6QXAyNGZ5UjF4SWNFa0tEdkltd2VzNVJfdVllZFVaNThZMm5QRHFKaUxHMEhJa3NjejdyQzVCS1haN3ZpSWhlUWl1UFpLQXJPbURRbm4xeDFkV1huNkE5Mk1TQ2Y5STF6UE5BM2xTODlEb0pEWjNpdUd2MGVJaHZ3b3RGTnhFeDZIakg4OTJEOTh1U1BpbXBSUUxNUVZCOGRMaGZvN3NPM2h4Q3p0T0xWZjBwV0dTOWVj?oc=5",
     "fecha": "2026-12-22T07:42:22+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "6c4c4fc1ba193deb306bfb19d37a72ba87cc4aff2517ab9cd69bc4344ee6d15a",
+    "titulo": "Hopium amplía su exclusividad para adquirir una firma industrial europea",
+    "descripcion": "Hopium amplía su exclusividad para adquirir una firma industrial europea",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUDlKTXcxRHRJZjRjcHpkRjhjOVBGaVlxMmhubFZ2VjFwUWd5VU55b3dWVWFBdVVnNzlWQVYtTl9Pc1k0b1Fma2RmNmtiOGxtc1gxYURORS1sY05HM1lSMlhibHl5dHRBTm9tc1g3XzRzVzBzN1B3TzBCRVBkSXZkdklrVGY4c1IxbERoMmlXa3RwaThhTjk5ZXJZSzNXcDlpSzMxMGhPM3VLSHJRRUczbmJUeGF1LUJ6UUVTOHNwRHk0dDhOXzF3?oc=5",
+    "fecha": "2026-12-22T07:32:17+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -488,6 +1104,14 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "f6273886d39733a078d6a273730703e7399d1dc9c3c3f4270b5ad93c0211e65f",
+    "titulo": "Kayne Anderson BDC, Inc. : BofA Securities da una recomendación de compra",
+    "descripcion": "Kayne Anderson BDC, Inc. : BofA Securities da una recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0d2bld2VzFSbncxcVJ4VHhGekV2dUdrMzFOclJETXRrWjJGTGJnUnZjWGJyTGdFN1NNWDRaeF9GcGRUZ2hvb3RHWE8tU2liNVZlOUVtVWRYbTl6Y21yWkFlaGcxRGhSZkR1RlJBNXp1bDFwbUFoX2ZKQ0p5dEhBRm9uZHh1blg3dEZ3WWRHUmgtRzJFdy00UXRlWkFpeEF2QzF5UkdRcjI2LU9MVmZFTi1CMXdheWlVWXExMTlBUnpMOTQ?oc=5",
+    "fecha": "2026-12-21T14:06:39+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "5f0a8d6dfb05ea0c3b569303ce820305a2fb812bd11e8bfffcec65345387aa3f",
     "titulo": "Affärsvärlden otorga una recomendación neutral a Proact tras su adquisición en Noruega",
     "descripcion": "Affärsvärlden otorga una recomendación neutral a Proact tras su adquisición en Noruega",
@@ -520,6 +1144,14 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "61960e6fc8b6bb101e8360df5f4c0ae5620a793a6a31eecdcf72533fabb1c9c1",
+    "titulo": "IntegraFin Holdings plc : RBC Capital Markets da una recomendación de compra",
+    "descripcion": "IntegraFin Holdings plc : RBC Capital Markets da una recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWJQc0dLUmFiSEZiRFByQkd3TUpBSG9pOXFVV2xwN0R5VG45T2ZQbWJOc2pmTm41OWlzVmZ6ZG9sczBFdGMweV8ySWl5LTVuRG9qQm4xWlRxRFliNTFEbWJRWi10OU9xb3c1dlhmZGRiX1dOUG1VLUdCbWFxR1U3ZmlwSTZWWkdiOURBWlNhdGFvY19Wem90OXpqb3VQbWF0WG5KM2I2MVdDdElhanNPdFhGbEJxZTBHVXhmNl9JQlRJaC1CLW1ObmJn?oc=5",
+    "fecha": "2026-12-21T14:02:29+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "1ad02856ea5c34a024e2289b94a1a248d1d4f9dfd404d7ba69aa1bbec78d39ee",
     "titulo": "Ericsson refuerza su presencia en las infraestructuras de inteligencia artificial",
     "descripcion": "Ericsson refuerza su presencia en las infraestructuras de inteligencia artificial",
@@ -533,6 +1165,14 @@
     "descripcion": "Transcript : Gjensidige Forsikring ASA - Special Call",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeXVibFZUeXZpNWFqTzNsT3RiUlpfVjh4UzdlR3hvOE82TlB4eFNZREYxTUJQZnI2alpvZlJGVnAwaWpCd0ZqNTNXcHBYNWpScEt5OHBIakFYOTVzNjR3UWtIdHJRRHc1dzZQSWtTSGlGMDVsOFVrZWhJWkZ1RVFpeWg1WDh5MXpXQlg4TERLR0x2dURacW5QWmpYTkY4MXplZFRDRWZzZ0w4T1NOMTJWQ0tTVzRRTTdLSTZwaUEtZVdpZk5HS1lrUzhhLThpN3RGN0wxb0I0V3F3ZExGQ0EyLVJ5WQ?oc=5",
     "fecha": "2026-12-21T13:35:51+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "54e97e0ca91b7a37bee2b326e5a8be030c91844685b8ef1b0912feb9a936e382",
+    "titulo": "Capricorn aflora una posición corta pública en Castellum",
+    "descripcion": "Capricorn aflora una posición corta pública en Castellum",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTE1qRTJacTFVdHNTN0IyU2k2Sk1PWlQ5akhhaHRfZDFQZkJZWk5VVXVNSm9YQ1VUUmUwWUhmSGhIMlUxYXpQWHJkVnZDVlpFM0FUQS1PMTQ0eHhndkxBRDhEY2o1WXNoQmo2cFlqb1Vzdy1ZRXc4YTRKTEpBeDV6bkpWMUpka09JbzJZSVVwSjZtcnQ0b2xISUh3RVVwOTBYcF80enFaQVRVcjdMUEpxalFB?oc=5",
+    "fecha": "2026-12-21T13:27:22+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -557,6 +1197,14 @@
     "descripcion": "Primera señal de fortaleza en meses en Telefónica",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeThBU2E5VkpuYWF4Skgzdm12RGZrcG1JQ0llOW9aMFgyeFVsRGtzenJydlJqUGdJMlpqdDNrNG9qMUlzWXpVb1BIQzN4aG5YRndYemhCbnVtQzN0YThYalBjZ2tja2RWUkVfdkt3anhlc0JlY2V3YlFRRElSb1dtbmRtNkwxbmNHay1RN2FyR1dFd2Zsa0ZUaWd0aGNCc1RaeEhzS1NKUkg?oc=5",
     "fecha": "2026-12-21T13:11:15+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "b37e2dac293a20fa74d0a0aea905f60ab339c102622d59b485ed7f1e84060f09",
+    "titulo": "Bitdeer Technologies Group : Cantor Fitzgerald da una recomendación neutral",
+    "descripcion": "Bitdeer Technologies Group : Cantor Fitzgerald da una recomendación neutral",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX3QySVdUS0hyeGEtdTBacGo5QUtiWTdMWG45U2hONlpNWXR1N3Uwc09DMTNYRVJjY29BNFZMdnpXWjRXNDY5blcwUlNxbzlJbS1yMy1pUjJjelV4NFNnRWRrLWhuQkdWdUVNcjhYR0I0VU55TDJybmlPdTQ1NktJSFFTT3h6VkxQZG52OWFpODhUcVN5RUx3S0VjOGJvRjA5NGhIQmFJdW81SWtrVGFUakswMFR2WHExbDBUQ1daTl9mUWpxXzJWSg?oc=5",
+    "fecha": "2026-12-21T13:01:43+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -816,6 +1464,14 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "22e89706d200fd1584ee2475d1f7fe39a134814bd5585538a7dd08df1df4aec1",
+    "titulo": "Duke Capital culmina su desinversión en New Path Fire and Security",
+    "descripcion": "Duke Capital culmina su desinversión en New Path Fire and Security",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHZaQjNKa3JIR0F6R2o5LWRFYXAyY1BqaWxLSV9fTm1iZXpMb3BDdUVSNkFkRlFpUk9aWHJOVmd3aGQzMDktWUllVHU3ZEVFck54V0UwZUNKWkhUWTFrbTRGaEFMZjBPQmpvWi1MdEVfUWhkUWVfZ0VVOHhIMXJoejRJby1NQ3dBWGhiSkREc3l0VjlvNklDRzBGQ0JTXzFIaEhHRXctUnVQUTY2ZzdncjVRRWQ2UElXamM1TkpRdw?oc=5",
+    "fecha": "2026-12-21T10:27:25+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "790471532aee2f9eb44a28b85b0cbaa5cf8ccdc2d4a44a253db87bdc2f5d8716",
     "titulo": "Rheinmetall nombra un nuevo director financiero",
     "descripcion": "Rheinmetall nombra un nuevo director financiero",
@@ -904,11 +1560,35 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "bfd6489793f4d8b0fb02656c2de7a3a17e4e0ec2bc8918cada1f1b797fdd5882",
+    "titulo": "Hexaom celebra la prórroga del préstamo a tipo cero hasta 2030",
+    "descripcion": "Hexaom celebra la prórroga del préstamo a tipo cero hasta 2030",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2VxbW9HOTJSdmtnLVNEY000Y1BlczdGSGJncFpaLUxyMmVMMlVyWGp5UUYybWdPZkJwT0kybjQ0bWczYjVhX0RxQ1l5Njc2NU8wblYtTVNzTU1RV3hjLTFyYTlkVGR6RW1CaXNCTDc1dUdkbTJxREZ1QnNRRTR0dzgwMDVNSG5jTVZ2Tl91Z2N6OWpvblB5ZnNONkprTXlnVngtM1JKNE9XeTZEYThhdGw1TDVRaVpiUEE?oc=5",
+    "fecha": "2026-12-21T09:06:25+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "35839f9a8700bf6f2aedd50f8d27c289157e2b3ac8e16f96305a8360280dce05",
+    "titulo": "BW LPG acuerda vender un buque de gas licuado de petróleo",
+    "descripcion": "BW LPG acuerda vender un buque de gas licuado de petróleo",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0JBVENhOF9wMU1pc1FSUjdXYkdaOVIzR0l2cFlib3k2V0ZrbjdYLWF4U2NuYlRGQ2tLQlBYSGVvZGFPdW9tSDVJUVFxWDMtSjJIN3VCYnFyNjB4VEppNW5CX1lnSkM2a1lQanVpeDIwMEhLTnNHa0FBeHl2OG11aDQ1ZEFDVlN6SGs4YkFhV1o1S3RxOXZvbGpGa1R5a2U2TG1nM2k2bmJPVkt6UVJMWXJXUQ?oc=5",
+    "fecha": "2026-12-21T09:02:27+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "e412b3cadac1608bdf75ea95bfae96ec6ecc4f1b79ecf18ab4a3c33dac1e3bfe",
     "titulo": "Nokia prueba una innovadora tecnología de radio con Airtel en Zambia",
     "descripcion": "Nokia prueba una innovadora tecnología de radio con Airtel en Zambia",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2MyMmFHNG5iV0xkTmliRTFZR2ozQzl5dDladkFlQllQNHJ2NkdYMmJ6WUpZVlRheXY2Mm9NRGJHQm40MjBOTUg5bjNESHowa21udWNPcGtYY2FQeF9ENGRTQmE4YTNzUE9meWdpMFBrTDludFU5NlBlWmhQSEd5QXhLb25meXo0TklsRldWdGZSY3owandqVnMxY2xuU3VtejhtekxqcFFoaG1pYjhLOG5sVlNZQ3NfcTRLWDJ5SHFTUQ?oc=5",
     "fecha": "2026-12-21T08:57:18+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "f322a7a0da290925b22a36453d04f94ce820cc36306195fc839e71537a0fb17d",
+    "titulo": "VINCI : El Jefferies continua con su recomendación de compra",
+    "descripcion": "VINCI : El Jefferies continua con su recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakN4Sm9BSTlQSGxyVzEtSlRmNnhQX0U4amhZN3VUNzlDVldkaV9TVWVUak9fVGkzbVk2M05VZVhOMlVsY1RBa2JiOFZVelFqYnlORHVHNDR1bnV6OTlVeWlRZWduV0h6OEdkYk45WDVOaG4zeGI0ZmUySk5IODZEUDhYQ1BMam1aQXNEMTRReEFKTTFYYVZMQzRvRmU2RUItWmtsQ0RxbWlnS3V6aWhiREtSWWo?oc=5",
+    "fecha": "2026-12-21T08:38:26+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -925,6 +1605,14 @@
     "descripcion": "Kore Potash eleva su participación en Sintoukola Potash",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeEFDX0Zvc2N6UEJQZ1ZwSWRUcXZUcEE4aXYyRXpWRjZCWlNCYm5vRzYxYUNuRmEzdDZqRDQyN2FNU0NoQ0lfSE9DMjRxM2hORDFQbzAxR3VXRUNIaU53UUNHb0w4NkkxcmNCZXJnd0FCWjlQN2t1d0EzSEJxbi1pNzhXeWRaTkJJOFhHYjc0VXFpeVdBam1WdFF4dnpjcHN5T3RsaUlvU0FYNlRnZnJqWQ?oc=5",
     "fecha": "2026-12-21T08:29:21+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "39b0bedcca701a1f3a823ebb6535e6e202e32bce99ac740ca84f6d6716d511f6",
+    "titulo": "Creado un sindicato de reaseguro en el Lloyd's para AXA",
+    "descripcion": "Creado un sindicato de reaseguro en el Lloyd's para AXA",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXJKNHJwX0NoNGtYanloTlF4NW53bHN6bHMwT0c5eWlXSjRQYW1xOWhrUm1NVWJ1cTh3WDc2OWNoRGVtQUVMdHZWX3AyQU0xRXpoU041a245UGoxWUVXMExRdGZPaUJLaUk1bExaRDNPb0pCT0NSRUdRZmJ5Z2dHa0JoYU8yQTl0b1F6azItbkJ3Z1IwYXlHS1Zhcjl0OFk1N3lmQUl3cnA0WUpfcXF6WA?oc=5",
+    "fecha": "2026-12-21T08:24:45+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -949,6 +1637,14 @@
     "descripcion": "Jonas Sjödahl, nuevo consejero delegado de Arla Plast",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTZWb3k5MGlTNHhXUVBOTkNhb1AzWlpjSVlja2cxMklITjZVdWZjb1ZMaVVrbjlRN0FZU2RPZzJ3VENtRG8zRzRIQmVwWThOMWJaYVNkLVpVQldkd3ZaZmN4SDM1NklIZmhzNXdKQnZjMUdibWxYQWEwTTJqbFhjcHRYWWJwb1lDMVhVUmdkUTB2S0hEMVVEVVAtbUowTmFWZ05JU0V3Z25zS1BD?oc=5",
     "fecha": "2026-12-21T08:01:19+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "9c862c087a5701013dac1767cff0bc9871d8e1698798ce063da69d72aac273b4",
+    "titulo": "China Nuclear Engineering revela nuevos litigios por 3.800 millones CNY",
+    "descripcion": "China Nuclear Engineering revela nuevos litigios por 3.800 millones CNY",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQenl4NjVnNXNxcFRpcC01RnBxT1pFQ3V5NElpN1BpUjJOenV6RnVIbVVBc01hV0ViWUI3T2ZMOXlWLXlvQ0NReDFwbXd4YzBqd01COTBWMUpLQnE0RGN5Q2hKdnNfcjhpT1Z4SFhYRW5JVkMyMVhpbDl5V2hzXzFsS1FWcU8xSm1kc05WV21jWVNLOU5DeUx3OV9sVWlpZ0xiSHZ0TTNVbUVKdUNvS0pVVjE2d0M5NXFVWUM0STlXWWZsNlBZdmc?oc=5",
+    "fecha": "2026-12-21T07:55:15+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -1008,6 +1704,14 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "d74d05540c2de14a98e7a6f3a35260c764051893643b39b6500f716027360092",
+    "titulo": "Bigben Interactive y Nacon: la justicia aprueba los planes de reestructuración",
+    "descripcion": "Bigben Interactive y Nacon: la justicia aprueba los planes de reestructuración",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUo1RUJHdjBJOVhBWDFJMm5WSF8xWEQ2VVlZTm1wMEhWRTNaaGw0QWlzZGR4ZmJmdF84bXZZOUFwRkJjczFHWDZ1OERfV0pMb2kzZ3B5di0wUTNGVlM3SGY1R3ZKUGRkODdfUGRWY0xsOG5fY0M5SC1BbkY5bkt0YXFVMXUwTG1JRDJWaDI2MjhIZC15VnlzOW5INGItTzVHaFRoMG9PaDB0RlEzS2RoYVIxNkhkMmtpMldoTzItaFBDUUo0aE9EVXhnYW9EUQ?oc=5",
+    "fecha": "2026-12-21T06:33:31+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "56cbe7316312f67be6f9c825cad7f12e176ab1ac958a65fac2a159a42b4f3dab",
     "titulo": "Theon y Safran crean una empresa conjunta en optrónica de defensa",
     "descripcion": "Theon y Safran crean una empresa conjunta en optrónica de defensa",
@@ -1056,11 +1760,35 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "a3908fab55d15db502dff1c084dff5929f23cbc5a1422a06b2d4cb65012ced04",
+    "titulo": "Solutions renueva un acuerdo de financiación bancaria de 500 millones SAR",
+    "descripcion": "Solutions renueva un acuerdo de financiación bancaria de 500 millones SAR",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnRSZFVjUzRNc2hoa2VEZ3hVTnJXd25nZXdyQ2NtTWdTaVZaQ0tXSlVJUVRBa0lEeXY3TWFnNTlDV2tYTlgwMnRDOVhqOGp5c2VPS2tTVnBaWnBVQXAwRXJGWEgwU2NXc2hfTFNacVo5Q1NCLUxGQXd3dEoyMXhxZUxpbk81bGVEZUVncmZlUXR4RVhCdVQ5TWRlTnhOSWtIX0xYTmZ4anRtWFpVeWUwaTFoVXNMVE5HSDdnbldjbXpkQkh3cGhXRg?oc=5",
+    "fecha": "2026-12-21T04:24:21+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "d2e41cdc9b2fc0c175e809e2296b8a94c8a90081c52e696cea953b7d6a1a9b80",
     "titulo": "Verisure confirma negociaciones de compra con CVC Advisers",
     "descripcion": "Verisure confirma negociaciones de compra con CVC Advisers",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTF1N1VRdGxaUzIwN1RnTVNMNzVYd3RzYjd2NHpzX2xSQ01BeUpyUTROb3NVNDBHSnZqTk5oVF9lTkR6Z2p6QmxSUEpCX0NTLS1mZi1QdElZQzJWNUgzcWd6YW4yLWprby1KWUVNelFPeWlWQkRPZXBHalZ5OW9YMUQ3Z1kxRzUxekVNOW5NaXZEbUVXVlZnRFd6LXNxeWJ1anBvM1l1Qk8tX3ktZ1Y2V0VfV0Q?oc=5",
     "fecha": "2026-12-21T04:09:11+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "e1c54ecfa8f44b063abccdc38ef3e6f94ae2259737e39a82a5e0997f4f70677c",
+    "titulo": "SICC Co., Ltd. : Daiwa Securities se mantiene neutral.",
+    "descripcion": "SICC Co., Ltd. : Daiwa Securities se mantiene neutral.",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGJhTUJESVZOaVFfTm5ocjQ2akpuVmFQQjJhR3VsRkgzSHBkbUhOeEJydG1WMThPeldBSF9uSWNKd0paZElrQW1wZm9uWXRpOVJ3ZWFqdmNIbXgwSGdQdVF2RmxNdVU1cXpYXzVEajFvaVhaQ01yUVNTb0twWU9WMnBITHJGc3FGYmx2SVh3UXVnNlhuM3pEaG55OVJBSEw4VFp5N1dWQQ?oc=5",
+    "fecha": "2026-12-21T04:00:50+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "3bbbb6a3e13a1e9e48e2493a02923f46c7612648ca0cb9e4c45948118461281f",
+    "titulo": "Auckland International Airport Limited : Forsyth Barr reafirma su recomendación de venta",
+    "descripcion": "Auckland International Airport Limited : Forsyth Barr reafirma su recomendación de venta",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0htUDZzakktSEk1WlBBR08tcklEN2hWM3lUUmdZaFZnUllsclA0NGFxOHZiOGF3QkVva1BEeU1acXQtMDcxa2RIWGtTcUFYbFh2MHBnMk50aHd6Vy1tRVVMU3F4dU92UTZrMlJ4aHVDR1c3WC04X05xQVY5SkM5R2NiT2Z1elNjT3MxQmNuQnB1eDM5cWVSdWtiUnRuNmh4Wi1FR0xqQXFlSnFCdXh3TXh3N3BqNUlCYy1EUjY5bDVYYlhDOVRMbzJDX2hCRmRibWZfS1lkSC13UQ?oc=5",
+    "fecha": "2026-12-21T03:01:49+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -1088,11 +1816,27 @@
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
+    "id": "6b2f1609371579a34ddfe90ffa886cb22b0cd430b19e8ddafae4d96a108d5ec0",
+    "titulo": "Mitsubishi Heavy Industries, Ltd. : Goldman Sachs mantiene su recomendación de compra",
+    "descripcion": "Mitsubishi Heavy Industries, Ltd. : Goldman Sachs mantiene su recomendación de compra",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHJ1TUl4c1I3cXlwcTJwYnJ4LXJtMnpiYUpHQ0JtMDZaNlRJQzVlUnBDMDVuWVRQNFNRV0V3a3Eyc1YtWjBGZVdLUW5xeHhWTUhQbzlfa0l0SFI4YmxyY1VpekliWmRPeU54V0NySlNkZlZzc3RYcVhmWWZOVmp5Q1pObXUtZ3dMMXpoamJCNjRwUVJISGIzYjRranNUeXZvUVlKMFVBSjFKUzZRZHFBOFFVMXQ5N2pQWnZPSzBrbzdKQWdSX3o0MnZndXJJTWgwMnJv?oc=5",
+    "fecha": "2026-12-21T03:00:52+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
     "id": "e49ed5cf76e8c2d245d533c2b1393aef4c63484586fe5e7d9abbf74f08b0ad14",
     "titulo": "Renesas Electronics Corporation : Morgan Stanley es menos optimista",
     "descripcion": "Renesas Electronics Corporation : Morgan Stanley es menos optimista",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0k1NVJ0WmJic25Idk4tWGhsWDdaalZBN1V5MjFfSEZpMXpsWnRpMFhfenJTUG92cWVhS2s3eW1ta3Z6TDhWX0R5YU5QM3Mza0pobHRYeXlzX0k0MUxxckIwc3hXQzJzaVdfUm1aNDFuMTFYRVoySE42Y0IwWDVYQmtwSllDdTJTdV9aZXlVSkR3QVRQbW1ZbzV5UERjM3R2UkJPaTJtbEx0cVJSWmNaLVpXZzZ3RDI5LTBEbGZR?oc=5",
     "fecha": "2026-12-21T03:00:40+00:00",
+    "seccion": "MarketScreener España vía Google Noticias"
+  },
+  {
+    "id": "31cd37ba66d7054607e18ff9dd48ec00fbad2c0e5cfda7d73c76bc1fc324607b",
+    "titulo": "GPT Group eleva su dividendo",
+    "descripcion": "GPT Group eleva su dividendo",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjkyR3FOemFILVZRNnpLcjlBcWVsTnRPbUFqcld3VzZWUmhrbXl4UEtZVkU3emFnNGpFRXdSMDJDdm5tLS03eDdCNFBLclVMT05UaFNNSXFoTndnemx5ZTJNanZZZnhsN2tLNlZaYlVpWlpJWU9UVHpWaUJOdlBfWVZFN041NFFINDE1Nw?oc=5",
+    "fecha": "2026-12-21T02:33:31+00:00",
     "seccion": "MarketScreener España vía Google Noticias"
   },
   {
@@ -19254,749 +19998,5 @@
     "url": "https://es.marketscreener.com/noticias/alibaba-presenta-resultados-dispares-en-el-segundo-trimestre-y-acelera-el-gasto-en-inteligencia-arti-ce785ed2dd81f420",
     "fecha": "2026-11-19T17:19:00+00:00",
     "seccion": "Todas las noticias"
-  },
-  {
-    "id": "7ffa285b3b5c9d8765e0278cd0f54bf3128e93ac5ac9c8bd26721064c944f30c",
-    "titulo": "Erfo mantiene estables sus ingresos y eleva su caja neta",
-    "descripcion": "18:19 Erfo mantiene estables sus ingresos y eleva su caja neta AN",
-    "url": "https://es.marketscreener.com/noticias/erfo-mantiene-estables-sus-ingresos-y-eleva-su-caja-neta-ce785ed2dd81f426",
-    "fecha": "2026-11-19T17:19:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "343ba55641701379abf63db5e4b6463843866eaee1e9005910ac387e730766ec",
-    "titulo": "Alphabet planea una emisión de bonos en Canadá en cinco tramos por 3.500 millones USD",
-    "descripcion": "18:17 Alphabet planea una emisión de bonos en Canadá en cinco tramos por 3.500 millones USD MT",
-    "url": "https://es.marketscreener.com/noticias/alphabet-planea-una-emisi-n-de-bonos-en-canad-en-cinco-tramos-por-3-500-millones-usd-ce785ed2dd81f526",
-    "fecha": "2026-11-19T17:17:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "7154008024723aed39553c170ac98069da7445e936705bcd6411289aa3f6f608",
-    "titulo": "El FTSE 100 cae, pero Anthropic debuta con fuerza",
-    "descripcion": "18:17 El FTSE 100 cae, pero Anthropic debuta con fuerza AN",
-    "url": "https://es.marketscreener.com/noticias/el-ftse-100-cae-pero-anthropic-debuta-con-fuerza-ce785ed2dd81f521",
-    "fecha": "2026-11-19T17:17:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "df18e43b67359f0df32e2d05e769ec30ff1834e8fd4999e308ff5ae2f8a8c71f",
-    "titulo": "Deere reafirma su acuerdo de reparación con la American Farm Bureau Federation",
-    "descripcion": "18:15 Deere reafirma su acuerdo de reparación con la American Farm Bureau Federation MT",
-    "url": "https://es.marketscreener.com/noticias/deere-reafirma-su-acuerdo-de-reparaci-n-con-la-american-farm-bureau-federation-ce785ed2dd81f626",
-    "fecha": "2026-11-19T17:15:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "ca1713ad3d6da99559eb44ebd604e6956783fb976d44c95cd11aca955966039d",
-    "titulo": "Banco de México: no se prevé que la depreciación del peso afecte a la inflación",
-    "descripcion": "18:13 Banco de México: no se prevé que la depreciación del peso afecte a la inflación RE",
-    "url": "https://es.marketscreener.com/noticias/banco-de-mexico-no-se-preve-que-la-depreciaci-n-del-peso-afecte-a-la-inflaci-n-ce785ed2dd81f720",
-    "fecha": "2026-11-19T17:13:00+00:00",
-    "seccion": "Macroeconomía"
-  },
-  {
-    "id": "d62bf15fb63261a106e019c88a55bfa0d35e73c858df797f5280a0d03049e8f1",
-    "titulo": "El Banco Central de Brasil vende 1.000 millones USD en una subasta al contado ante la debilidad de la divisa",
-    "descripcion": "18:12 El Banco Central de Brasil vende 1.000 millones USD en una subasta al contado ante la debilidad de la divisa RE",
-    "url": "https://es.marketscreener.com/noticias/el-banco-central-de-brasil-vende-1-000-millones-usd-en-una-subasta-al-contado-ante-la-debilidad-de-l-ce785ed2dd8efe2c",
-    "fecha": "2026-11-19T17:12:00+00:00",
-    "seccion": "Macroeconomía"
-  },
-  {
-    "id": "9aad8a4ed9a26af27fa2f30c789a996467323e708dec53978ac3cca9e0530cba",
-    "titulo": "Retirada una alerta errónea vinculada a varias empresas",
-    "descripcion": "18:12 Retirada una alerta errónea vinculada a varias empresas RE",
-    "url": "https://es.marketscreener.com/noticias/retirada-una-alerta-err-nea-vinculada-a-varias-empresas-ce785ed2dd81f724",
-    "fecha": "2026-11-19T17:12:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "69c048149a8d0ab1d59a294e62ee57cb6b089f17e144bbe2b5c4132f5a4410a5",
-    "titulo": "Las solicitudes semanales de subsidio por desempleo en EE. UU. repuntan ligeramente y el mercado laboral resiste",
-    "descripcion": "18:11 Las solicitudes semanales de subsidio por desempleo en EE. UU. repuntan ligeramente y el mercado laboral resiste RE",
-    "url": "https://es.marketscreener.com/noticias/las-solicitudes-semanales-de-subsidio-por-desempleo-en-ee-uu-repuntan-ligeramente-y-el-mercado-lab-ce785ed2dd8efe22",
-    "fecha": "2026-11-19T17:11:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "992cc9675e2201532ceb26c9a725c2042f0ee9c838d13a1f3026ffd081340537",
-    "titulo": "Chubb Limited aprueba un dividendo trimestral, pagadero el 5 de enero de 2027",
-    "descripcion": "18:05 Chubb Limited aprueba un dividendo trimestral, pagadero el 5 de enero de 2027 CI",
-    "url": "https://es.marketscreener.com/noticias/chubb-limited-aprueba-un-dividendo-trimestral-pagadero-el-5-de-enero-de-2027-ce785ed2dd8ef22c",
-    "fecha": "2026-11-19T17:05:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "0f5bc5da21b5be0a5a30ffb75914fc3a537252ebe66466a6a3fca8cfdc4f5dd9",
-    "titulo": "Estados Unidos prevé anunciar la causa de la avería que paralizó los vuelos en todo el país, según la Administración Federal de Aviación",
-    "descripcion": "18:03 Estados Unidos prevé anunciar la causa de la avería que paralizó los vuelos en todo el país, según la Administración Federal de Aviación RE",
-    "url": "https://es.marketscreener.com/noticias/estados-unidos-preve-anunciar-la-causa-de-la-aver-a-que-paraliz-los-vuelos-en-todo-el-pa-s-seg-n-l-ce785ed2dd8ef225",
-    "fecha": "2026-11-19T17:03:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "bce484279c87f91b20edf7983ca399265fee37874f43636f0e10ca921543eb77",
-    "titulo": "La escalada del gas podría encarecer en 16.000 millones EUR el coste de la electricidad en Alemania, según un estudio",
-    "descripcion": "18:01 La escalada del gas podría encarecer en 16.000 millones EUR el coste de la electricidad en Alemania, según un estudio RE",
-    "url": "https://es.marketscreener.com/noticias/la-escalada-del-gas-podr-a-encarecer-en-16-000-millones-eur-el-coste-de-la-electricidad-en-alemania-ce785ed2dd8ef426",
-    "fecha": "2026-11-19T17:01:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "4661a9d0ad91b078f82de266a18dbb43fc002d75bb0ca8ee793a25851b01445c",
-    "titulo": "Viral Patel analiza el auge inversor de la inteligencia artificial Viral Patel, consejero delegado del fondo de capital riesgo BXPE de Blackstone, asegura que la demanda de inteligencia artificial se está acelerando en lugar de frenarse, a medida que las empresas... 18 de noviembre 2026 a las 18:01 ",
-    "descripcion": "Viral Patel analiza el auge inversor de la inteligencia artificial Viral Patel, consejero delegado del fondo de capital riesgo BXPE de Blackstone, asegura que la demanda de inteligencia artificial se está acelerando en lugar de frenarse, a medida que las empresas... 18 de noviembre 2026 a las 18:01 MT",
-    "url": "https://es.marketscreener.com/noticias/viral-patel-analiza-el-auge-inversor-de-la-inteligencia-artificial-ce785edddd8df127",
-    "fecha": "2026-11-19T17:01:00+00:00",
-    "seccion": "Entrevistas"
-  },
-  {
-    "id": "1b632117eaf83c40af90e33a88cc5d2e89984f414010824db6ac88d540ef6e77",
-    "titulo": "El Ibex 35 vuelve a teñirse de rojo por el desplome de Solaria tras su CMD",
-    "descripcion": "18:00 El Ibex 35 vuelve a teñirse de rojo por el desplome de Solaria tras su CMD DJ",
-    "url": "https://es.marketscreener.com/noticias/el-ibex-35-vuelve-a-te-irse-de-rojo-por-el-desplome-de-solaria-tras-su-cmd-ce785ed2dd8ef72c",
-    "fecha": "2026-11-19T17:00:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "06b6ec935fbce577984b9efc1922462cd3decb40ccb6e1bd431d5bcba14afecf",
-    "titulo": "El Ibex 35 vuelve a teñirse de rojo por el desplome de Solaria tras su CMD",
-    "descripcion": "18:00 El Ibex 35 vuelve a teñirse de rojo por el desplome de Solaria tras su CMD DJ",
-    "url": "https://es.marketscreener.com/noticias/el-ibex-35-vuelve-a-te-irse-de-rojo-por-el-desplome-de-solaria-tras-su-cmd-ce785ed2dd8ef720",
-    "fecha": "2026-11-19T17:00:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "094de5d90ecdd54ef870813792f5576a89a9fcba677ccacdaeda2d0bdb628f13",
-    "titulo": "The Home Depot, Inc. : Longbow mantiene una recomendación de compra.",
-    "descripcion": "18:00 The Home Depot, Inc. : Longbow mantiene una recomendación de compra. ZM",
-    "url": "https://es.marketscreener.com/noticias/the-home-depot-inc-longbow-mantiene-una-recomendaci-n-de-compra-ce785ed2dd8ef723",
-    "fecha": "2026-11-19T17:00:00+00:00",
-    "seccion": "Recomendaciones de analistas"
-  },
-  {
-    "id": "098a487e8bcee7de8faf076c978a4fe344f37523c0d7334d8ac51fa65dec7d5e",
-    "titulo": "Lowe's Companies, Inc. : Longbow reitera su recomendación de compra",
-    "descripcion": "18:00 Lowe's Companies, Inc. : Longbow reitera su recomendación de compra ZM",
-    "url": "https://es.marketscreener.com/noticias/lowe-s-companies-inc-longbow-reitera-su-recomendaci-n-de-compra-ce785ed2dd8ef721",
-    "fecha": "2026-11-19T17:00:00+00:00",
-    "seccion": "Recomendaciones de analistas"
-  },
-  {
-    "id": "2551227c37842051bd67361825ab239dc9cbe775995f47515fa00fed803336de",
-    "titulo": "Target Corporation : Morgan Stanley reitera su recomendación de compra",
-    "descripcion": "18:00 Target Corporation : Morgan Stanley reitera su recomendación de compra ZM",
-    "url": "https://es.marketscreener.com/noticias/target-corporation-morgan-stanley-reitera-su-recomendaci-n-de-compra-ce785ed2dd8ef727",
-    "fecha": "2026-11-19T17:00:00+00:00",
-    "seccion": "Recomendaciones de analistas"
-  },
-  {
-    "id": "467e45161b63a4875a985451ab8f56430d16681b4724a0a851f6e0b792ca9d6a",
-    "titulo": "CRA International, Inc. : Barrington Research reitera su recomendación de compra",
-    "descripcion": "18:00 CRA International, Inc. : Barrington Research reitera su recomendación de compra ZM",
-    "url": "https://es.marketscreener.com/noticias/cra-international-inc-barrington-research-reitera-su-recomendaci-n-de-compra-ce785ed2dd8ef725",
-    "fecha": "2026-11-19T17:00:00+00:00",
-    "seccion": "Recomendaciones de analistas"
-  },
-  {
-    "id": "089b1a1c37fd88a356d41a7efb446c1cdc9f483e7513f2c18bb57cceb214666e",
-    "titulo": "Las bolsas europeas cierran a la baja y el MIB se mantiene por debajo de los 50.000 puntos",
-    "descripcion": "17:59 Las bolsas europeas cierran a la baja y el MIB se mantiene por debajo de los 50.000 puntos AN",
-    "url": "https://es.marketscreener.com/noticias/las-bolsas-europeas-cierran-a-la-baja-y-el-mib-se-mantiene-por-debajo-de-los-50-000-puntos-ce785ed2dd8ffe25",
-    "fecha": "2026-11-19T16:59:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "f578401f4d37add2ac828be66dd39b4b6254e87ab9c3f1ffea0da642f22b4331",
-    "titulo": "Palo Alto se dispara tras batir previsiones y elevar sus objetivos anuales",
-    "descripcion": "17:58 Palo Alto se dispara tras batir previsiones y elevar sus objetivos anuales DJ",
-    "url": "https://es.marketscreener.com/noticias/palo-alto-se-dispara-tras-batir-previsiones-y-elevar-sus-objetivos-anuales-ce785ed2dd8fff26",
-    "fecha": "2026-11-19T16:58:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "8aa26e2164ef8c518e886dc3e549aebe014a49bb5611caebb3de6579ff886af5",
-    "titulo": "Anthropic debuta en bolsa en 111,5 dólares, un 35% por encima del precio de su OPV",
-    "descripcion": "17:56 Anthropic debuta en bolsa en 111,5 dólares, un 35% por encima del precio de su OPV DJ",
-    "url": "https://es.marketscreener.com/noticias/anthropic-debuta-en-bolsa-en-111-5-d-lares-un-35-por-encima-del-precio-de-su-opv-ce785ed2dd8ff026",
-    "fecha": "2026-11-19T16:56:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "09b47c34f33e1f8e02d80a5e9b945fc3e4d52572aa21457afd995701941f0c53",
-    "titulo": "Anthropic abre en el Nasdaq a 111,50 USD",
-    "descripcion": "17:56 Anthropic abre en el Nasdaq a 111,50 USD MT",
-    "url": "https://es.marketscreener.com/noticias/anthropic-abre-en-el-nasdaq-a-111-50-usd-ce785ed2dd8ff024",
-    "fecha": "2026-11-19T16:56:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "7e4d783bb1070c94bce530f7a2011c6d14e3662f3ec18ead561554029a1883e0",
-    "titulo": "Las acciones de Anthropic apuntan a una apertura a 111 USD por título, un 33,7% por encima de su precio de salida a bolsa, según Bloomberg",
-    "descripcion": "17:56 Las acciones de Anthropic apuntan a una apertura a 111 USD por título, un 33,7% por encima de su precio de salida a bolsa, según Bloomberg MT",
-    "url": "https://es.marketscreener.com/noticias/las-acciones-de-anthropic-apuntan-a-una-apertura-a-111-usd-por-t-tulo-un-33-7-por-encima-de-su-pre-ce785ed2dd8ff120",
-    "fecha": "2026-11-19T16:56:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "0d167990efee64482eb66581d17972b9091a93e207806a17c1aad066442c2dd7",
-    "titulo": "JD Sports cae tras recortar sus previsiones de beneficio por la debilidad de las ventas",
-    "descripcion": "17:56 JD Sports cae tras recortar sus previsiones de beneficio por la debilidad de las ventas DJ",
-    "url": "https://es.marketscreener.com/noticias/jd-sports-cae-tras-recortar-sus-previsiones-de-beneficio-por-la-debilidad-de-las-ventas-ce785ed2dd8ff127",
-    "fecha": "2026-11-19T16:56:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "d98c94bf9e80c99f095f221870e9a2839d99ecc5a7a290e249d27b9dfacd5921",
-    "titulo": "Las acciones de Advanced Micro Devices caen tras un informe de Hunterbrook Media sobre sus vínculos con China",
-    "descripcion": "17:56 Las acciones de Advanced Micro Devices caen tras un informe de Hunterbrook Media sobre sus vínculos con China MT",
-    "url": "https://es.marketscreener.com/noticias/las-acciones-de-advanced-micro-devices-caen-tras-un-informe-de-hunterbrook-media-sobre-sus-v-nculos-ce785ed2dd8ff126",
-    "fecha": "2026-11-19T16:56:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "ec667ab42e569269b47219036a7f34072ac8e5e8fd880cb7c88abc698598620f",
-    "titulo": "La bolsa suiza amplía sus pérdidas; caen las acciones de UBS Group",
-    "descripcion": "17:55 La bolsa suiza amplía sus pérdidas; caen las acciones de UBS Group MT",
-    "url": "https://es.marketscreener.com/noticias/la-bolsa-suiza-ampl-a-sus-perdidas-caen-las-acciones-de-ubs-group-ce785ed2dd8ff125",
-    "fecha": "2026-11-19T16:55:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "028107c605c831ceda1d887fddb7d3916ea704419f869aa7b8724ebd271b8047",
-    "titulo": "La Bolsa de Londres retrocede ante la debilidad de la confianza del consumidor e Investec lidera las pérdidas",
-    "descripcion": "17:55 La Bolsa de Londres retrocede ante la debilidad de la confianza del consumidor e Investec lidera las pérdidas MT",
-    "url": "https://es.marketscreener.com/noticias/la-bolsa-de-londres-retrocede-ante-la-debilidad-de-la-confianza-del-consumidor-e-investec-lidera-las-ce785ed2dd8ff223",
-    "fecha": "2026-11-19T16:55:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "b043aab931cde89cdbeddd958cf4c32873c423f57d6dcecec6968ead7902178d",
-    "titulo": "Melisron Ltd. presenta sus resultados del tercer trimestre y de los nueve primeros meses finalizados el 30 de septiembre de 2026",
-    "descripcion": "17:52 Melisron Ltd. presenta sus resultados del tercer trimestre y de los nueve primeros meses finalizados el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/melisron-ltd-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-finalizados-ce785ed2dd8ff327",
-    "fecha": "2026-11-19T16:52:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "e5789e59ac8295efc741c8e847d667781928753f7bf1f056730a999da980d825",
-    "titulo": "Tamarack Valley Energy Ltd. declara un dividendo en efectivo para el cuarto trimestre, pagadero el 31 de diciembre de 2026",
-    "descripcion": "17:52 Tamarack Valley Energy Ltd. declara un dividendo en efectivo para el cuarto trimestre, pagadero el 31 de diciembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/tamarack-valley-energy-ltd-declara-un-dividendo-en-efectivo-para-el-cuarto-trimestre-pagadero-el-3-ce785ed2dd8ff324",
-    "fecha": "2026-11-19T16:52:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "1b2fe900b406beb7d4fa53c082d2075e031e98203c07411cdbce73f15e43c616",
-    "titulo": "Tse Sui Luen Jewellery (International) Limited presenta sus resultados correspondientes al semestre concluido el 30 de septiembre de 2026",
-    "descripcion": "17:51 Tse Sui Luen Jewellery (International) Limited presenta sus resultados correspondientes al semestre concluido el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/tse-sui-luen-jewellery-international-limited-presenta-sus-resultados-correspondientes-al-semestre-ce785ed2dd8ff42c",
-    "fecha": "2026-11-19T16:51:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "9d67bfd644f9d0963200b5cee3c6b80183346473f57876725a4dc935d9ef21a5",
-    "titulo": "FabFitFun debuta en las tiendas físicas de Walmart con una caja de belleza sorpresa de edición limitada",
-    "descripcion": "17:50 FabFitFun debuta en las tiendas físicas de Walmart con una caja de belleza sorpresa de edición limitada CI",
-    "url": "https://es.marketscreener.com/noticias/fabfitfun-debuta-en-las-tiendas-f-sicas-de-walmart-con-una-caja-de-belleza-sorpresa-de-edici-n-limit-ce785ed2dd8ff525",
-    "fecha": "2026-11-19T16:50:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "b465b1d0bf1aab93543c15ab7e59bfc7d2dad5fe83a2f0fe5b5c0e9154aa6078",
-    "titulo": "American Rare Earths presenta los resultados del estudio de prefactibilidad y las primeras reservas de mineral de la mina Cowboy State",
-    "descripcion": "17:50 American Rare Earths presenta los resultados del estudio de prefactibilidad y las primeras reservas de mineral de la mina Cowboy State CI",
-    "url": "https://es.marketscreener.com/noticias/american-rare-earths-presenta-los-resultados-del-estudio-de-prefactibilidad-y-las-primeras-reservas-ce785ed2dd8ff527",
-    "fecha": "2026-11-19T16:50:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "12db6cb7f3d2f2fc12939a1f23228e6eb9a1b594e85769c620ca9558570efeb4",
-    "titulo": "¿Fue prematura la salida de Jensen Huang? ¿Se precipitó el consejo de administración de Nvidia al descartar el regreso de Jensen Huang? Antoine Chkaiban, analista de infraestructuras tecnológicas de New Street, intervino en Bloomberg Open... 18 de noviembre 2026 a las 17:49 MT",
-    "descripcion": "¿Fue prematura la salida de Jensen Huang? ¿Se precipitó el consejo de administración de Nvidia al descartar el regreso de Jensen Huang? Antoine Chkaiban, analista de infraestructuras tecnológicas de New Street, intervino en Bloomberg Open... 18 de noviembre 2026 a las 17:49 MT",
-    "url": "https://es.marketscreener.com/noticias/fue-prematura-la-salida-de-jensen-huang-ce785edddd8af120",
-    "fecha": "2026-11-19T16:49:00+00:00",
-    "seccion": "Entrevistas"
-  },
-  {
-    "id": "dd36a0ec6533f48d564fc721c80a2f1011893f176450fd437cfee23bd8cc8f03",
-    "titulo": "Cierre de Fráncfort: Pérdidas; Wall Street lastra al parqué pese a la euforia por Anthropic",
-    "descripcion": "17:48 Cierre de Fráncfort: Pérdidas; Wall Street lastra al parqué pese a la euforia por Anthropic DP",
-    "url": "https://es.marketscreener.com/noticias/cierre-de-fr-ncfort-perdidas-wall-street-lastra-al-parque-pese-a-la-euforia-por-anthropic-ce785ed2dd8ff622",
-    "fecha": "2026-11-19T16:48:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "1caa7f57487063b850d852f6a8a47445dae9bccf39bde83076e206c1f6dae387",
-    "titulo": "Solaria y dos valores más que han perforado soportes este jueves",
-    "descripcion": "17:47 Solaria y dos valores más que han perforado soportes este jueves DJ",
-    "url": "https://es.marketscreener.com/noticias/solaria-y-dos-valores-m-s-que-han-perforado-soportes-este-jueves-ce785ed2dd8ff626",
-    "fecha": "2026-11-19T16:47:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "1ae70b755d37332eb5c9b19b06ced4546b307f444a704aaa83d80036c10e4085",
-    "titulo": "Juicio por el fraude del diésel de VW: revocada la orden de detención contra un exdirectivo",
-    "descripcion": "17:43 Juicio por el fraude del diésel de VW: revocada la orden de detención contra un exdirectivo DP",
-    "url": "https://es.marketscreener.com/noticias/juicio-por-el-fraude-del-diesel-de-vw-revocada-la-orden-de-detenci-n-contra-un-exdirectivo-ce785ed2dd8cf02c",
-    "fecha": "2026-11-19T16:43:00+00:00",
-    "seccion": "Todas las noticias"
-  },
-  {
-    "id": "c3df8c7df1dbeaace78b8fa35a820c7f391cbfb5837f106a6a3897fc46c741f0",
-    "titulo": "JS Solar Holding Berhad presenta sus resultados del segundo trimestre y del primer semestre cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:41 JS Solar Holding Berhad presenta sus resultados del segundo trimestre y del primer semestre cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/js-solar-holding-berhad-presenta-sus-resultados-del-segundo-trimestre-y-del-primer-semestre-cerrados-ce785ed2dd8cf024",
-    "fecha": "2026-11-19T16:41:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "df5c51cbbf069bbe72f0e23a8aa8f037119df8cb31802e04b56af26cb3efda7b",
-    "titulo": "Golden Pharos Berhad publica sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:41 Golden Pharos Berhad publica sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/golden-pharos-berhad-publica-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerra-ce785ed2dd8cf12d",
-    "fecha": "2026-11-19T16:41:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "fe734e37d8bcc8d79fc4e1bb45f7465e42295bdfa88a04617e5c3141c4a89f9f",
-    "titulo": "Lotus Circular Berhad presenta los resultados del primer trimestre cerrado el 30 de septiembre de 2026",
-    "descripcion": "17:41 Lotus Circular Berhad presenta los resultados del primer trimestre cerrado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/lotus-circular-berhad-presenta-los-resultados-del-primer-trimestre-cerrado-el-30-de-septiembre-de-20-ce785ed2dd8cf122",
-    "fecha": "2026-11-19T16:41:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "6e6b667f1809211dd408da46ce0ca0f6d4b35c9d0ee36977c2517f859a2f64b6",
-    "titulo": "Ubisoft recortará 166 empleos en Montreal y Quebec",
-    "descripcion": "17:36 Ubisoft recortará 166 empleos en Montreal y Quebec RE",
-    "url": "https://es.marketscreener.com/noticias/ubisoft-recortar-166-empleos-en-montreal-y-quebec-ce785ed2dd8cf426",
-    "fecha": "2026-11-19T16:36:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "8d8666943e861e86b47fa823cc332f42f314842166d4e412486db85f0254b0b5",
-    "titulo": "CW Bancorp aprueba un dividendo trimestral en efectivo, pagadero el 4 de enero de 2027",
-    "descripcion": "17:36 CW Bancorp aprueba un dividendo trimestral en efectivo, pagadero el 4 de enero de 2027 CI",
-    "url": "https://es.marketscreener.com/noticias/cw-bancorp-aprueba-un-dividendo-trimestral-en-efectivo-pagadero-el-4-de-enero-de-2027-ce785ed2dd8cf425",
-    "fecha": "2026-11-19T16:36:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "fe31a6807f49ad32f5d9dc663c700684e0977822e61a234387048c0c79ffeee2",
-    "titulo": "Ganfeng Lithium Group Co., Ltd. anuncia cambios en su consejo de administración y en sus comisiones con efecto desde el 19 de noviembre de 2026",
-    "descripcion": "17:36 Ganfeng Lithium Group Co., Ltd. anuncia cambios en su consejo de administración y en sus comisiones con efecto desde el 19 de noviembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/ganfeng-lithium-group-co-ltd-anuncia-cambios-en-su-consejo-de-administraci-n-y-en-sus-comisiones-ce785ed2dd8cf52d",
-    "fecha": "2026-11-19T16:36:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "9a6910b6de11fa22abe7f8650d8f00b2d5534121d6f1d236b4c07c531df31a1f",
-    "titulo": "MS Concept Limited presenta sus resultados del primer semestre cerrado el 30 de septiembre de 2026",
-    "descripcion": "17:36 MS Concept Limited presenta sus resultados del primer semestre cerrado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/ms-concept-limited-presenta-sus-resultados-del-primer-semestre-cerrado-el-30-de-septiembre-de-2026-ce785ed2dd8cf523",
-    "fecha": "2026-11-19T16:36:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "317f55f25960155e7238bc6fb8c5e05a8b7ac5e1a95fa8cd34115d5f557445a9",
-    "titulo": "Tri-Continental Corporation anuncia el reparto de rendimientos ordinarios del cuarto trimestre de 2026, pagadero el 22 de diciembre de 2026",
-    "descripcion": "17:35 Tri-Continental Corporation anuncia el reparto de rendimientos ordinarios del cuarto trimestre de 2026, pagadero el 22 de diciembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/tri-continental-corporation-anuncia-el-reparto-de-rendimientos-ordinarios-del-cuarto-trimestre-de-20-ce785ed2dd8cf524",
-    "fecha": "2026-11-19T16:35:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "4d15dda1d6802558822c16d15e18ef158a72f5d858d73352d79246c4882c7245",
-    "titulo": "Volkswagen busca la congelación salarial y mayor flexibilidad horaria en su pulso con el sindicato",
-    "descripcion": "17:35 Volkswagen busca la congelación salarial y mayor flexibilidad horaria en su pulso con el sindicato RE",
-    "url": "https://es.marketscreener.com/noticias/volkswagen-busca-la-congelaci-n-salarial-y-mayor-flexibilidad-horaria-en-su-pulso-con-el-sindicato-ce785ed2dd8cf623",
-    "fecha": "2026-11-19T16:35:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "ff38e58c06915dbd93e766eb64b81ed052c0206bf08c776605c699b576a1c44d",
-    "titulo": "La mejora de las previsiones de ventas de Palo Alto impulsa el repunte de los valores de ciberseguridad",
-    "descripcion": "17:29 La mejora de las previsiones de ventas de Palo Alto impulsa el repunte de los valores de ciberseguridad RE",
-    "url": "https://es.marketscreener.com/noticias/la-mejora-de-las-previsiones-de-ventas-de-palo-alto-impulsa-el-repunte-de-los-valores-de-ciberseguri-ce785ed2dd8dfe25",
-    "fecha": "2026-11-19T16:29:00+00:00",
-    "seccion": "Macroeconomía"
-  },
-  {
-    "id": "0f2cbffd641c67a5dbb3b1dcf610a640ddbc39effd719a4fee6df59a5babcc20",
-    "titulo": "El Nasdaq sube impulsado por el sector tecnológico antes del debut bursátil de Anthropic",
-    "descripcion": "17:28 El Nasdaq sube impulsado por el sector tecnológico antes del debut bursátil de Anthropic RE",
-    "url": "https://es.marketscreener.com/noticias/el-nasdaq-sube-impulsado-por-el-sector-tecnol-gico-antes-del-debut-burs-til-de-anthropic-ce785ed2dd8dff25",
-    "fecha": "2026-11-19T16:28:00+00:00",
-    "seccion": "Macroeconomía"
-  },
-  {
-    "id": "aeae44545d91e5f0a45ff2ee2e4dcfe45cf4ab548cab5a7dfcd780a644b8354e",
-    "titulo": "Tronox Pigmentos do Brasil S.A. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:23 Tronox Pigmentos do Brasil S.A. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/tronox-pigmentos-do-brasil-s-a-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-ce785ed2dd8df325",
-    "fecha": "2026-11-19T16:23:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "9bc00c2989ed1900a3584edd8fb5ee3dde3ed48c1f5ebe5857d0eb5dc3a8abbe",
-    "titulo": "Unitronics (1989) (R'G) Ltd presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:22 Unitronics (1989) (R'G) Ltd presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/unitronics-1989-r-g-ltd-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-mes-ce785ed2dd8df421",
-    "fecha": "2026-11-19T16:22:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "b9bbb5d94a10f40d044ddff41bd05e86b05f5db573804590ce2899093b319a75",
-    "titulo": "Crazy Snacks Limited presenta los resultados del semestre cerrado a 30 de septiembre de 2026",
-    "descripcion": "17:22 Crazy Snacks Limited presenta los resultados del semestre cerrado a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/crazy-snacks-limited-presenta-los-resultados-del-semestre-cerrado-a-30-de-septiembre-de-2026-ce785ed2dd8df420",
-    "fecha": "2026-11-19T16:22:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "9d5c25963e362872ff19a20ec22e63a01c4779b5eb6f1e1414dc230b8eb75181",
-    "titulo": "MyTech Group Berhad presenta sus resultados del segundo trimestre y de los seis meses concluidos el 30 de septiembre de 2026",
-    "descripcion": "17:22 MyTech Group Berhad presenta sus resultados del segundo trimestre y de los seis meses concluidos el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/mytech-group-berhad-presenta-sus-resultados-del-segundo-trimestre-y-de-los-seis-meses-concluidos-el-ce785ed2dd8df425",
-    "fecha": "2026-11-19T16:22:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "cdfd83a6a09a70950e3ba660449e354eea7312d334de4c0aa52785acdda2bcbb",
-    "titulo": "Zecon Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:22 Zecon Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/zecon-berhad-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrados-a-3-ce785ed2dd8df424",
-    "fecha": "2026-11-19T16:22:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "3c73b43766b0f0cc844629cc9d84d973f2867d6a72828579c0a32fbec0a2a677",
-    "titulo": "Newegg Commerce, Inc. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:21 Newegg Commerce, Inc. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/newegg-commerce-inc-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cer-ce785ed2dd8df525",
-    "fecha": "2026-11-19T16:21:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "196df80dafe5834cc82bd3756909c0a99d34312a7775b5c9567c351f61107f5b",
-    "titulo": "Tsakos Energy Navigation Limited presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:21 Tsakos Energy Navigation Limited presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/tsakos-energy-navigation-limited-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primero-ce785ed2dd8df62d",
-    "fecha": "2026-11-19T16:21:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "999a485c5a45382e245da88b7d7ad692deedfbd8e6b101b51401e946efa7aacc",
-    "titulo": "PulteGroup eleva su dividendo trimestral en efectivo, pagadero el 5 de enero de 2027",
-    "descripcion": "17:20 PulteGroup eleva su dividendo trimestral en efectivo, pagadero el 5 de enero de 2027 CI",
-    "url": "https://es.marketscreener.com/noticias/pultegroup-eleva-su-dividendo-trimestral-en-efectivo-pagadero-el-5-de-enero-de-2027-ce785ed2dd8df72d",
-    "fecha": "2026-11-19T16:20:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "b3ca50e5f83351788351ca7c1d2fc5f9e05adf433fc9d53455df29bf12c242dd",
-    "titulo": "Safi Silver Corp. informa sobre los avances de su programa de perforación de 2026 en el proyecto Addana en Marruecos",
-    "descripcion": "17:20 Safi Silver Corp. informa sobre los avances de su programa de perforación de 2026 en el proyecto Addana en Marruecos CI",
-    "url": "https://es.marketscreener.com/noticias/safi-silver-corp-informa-sobre-los-avances-de-su-programa-de-perforaci-n-de-2026-en-el-proyecto-add-ce785ed2dd8df624",
-    "fecha": "2026-11-19T16:20:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "8df257b82fbc32db7e451e773f916d8cb66bd649714b5dbbd990f0226dba5c56",
-    "titulo": "Stolt-Nielsen aprueba un dividendo semestral de 1,00 USD por acción",
-    "descripcion": "17:19 Stolt-Nielsen aprueba un dividendo semestral de 1,00 USD por acción FW",
-    "url": "https://es.marketscreener.com/noticias/stolt-nielsen-aprueba-un-dividendo-semestral-de-1-00-usd-por-acci-n-ce785ed2dd8afe21",
-    "fecha": "2026-11-19T16:19:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "f88b6cc5bb8f385dc45b07b051c9219d925d527ff8ffa9a9b4da02ed597dee62",
-    "titulo": "El interventor de Nueva York 'seguirá dando la batalla' ante la salida a bolsa de Anthropic El interventor de la ciudad de Nueva York, Mark Levine, ha calificado de 'decepcionante' que Anthropic siga adelante con su salida a bolsa esta semana, a pesar de las peticiones para que la empresa... 18 de n",
-    "descripcion": "El interventor de Nueva York 'seguirá dando la batalla' ante la salida a bolsa de Anthropic El interventor de la ciudad de Nueva York, Mark Levine, ha calificado de 'decepcionante' que Anthropic siga adelante con su salida a bolsa esta semana, a pesar de las peticiones para que la empresa... 18 de noviembre 2026 a las 17:18 MT",
-    "url": "https://es.marketscreener.com/noticias/el-interventor-de-nueva-york-seguir-dando-la-batalla-ante-la-salida-a-bolsa-de-anthropic-ce785edddd88f526",
-    "fecha": "2026-11-19T16:18:00+00:00",
-    "seccion": "Entrevistas"
-  },
-  {
-    "id": "e8aebb9561d3e0e88aa9f2da65bbac62cedceb93c15355817787e18331ac7a2e",
-    "titulo": "Agora S.A. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:16 Agora S.A. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/agora-s-a-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrados-a-30-ce785ed2dd8af024",
-    "fecha": "2026-11-19T16:16:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "82482cb8b9ecdfdb562c4df864e26855445f1d1e6dfc08f1b3c4a4e3590ff1f3",
-    "titulo": "Formycon AG presenta sus resultados correspondientes a los nueve primeros meses finalizados el 30 de septiembre de 2026",
-    "descripcion": "17:15 Formycon AG presenta sus resultados correspondientes a los nueve primeros meses finalizados el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/formycon-ag-presenta-sus-resultados-correspondientes-a-los-nueve-primeros-meses-finalizados-el-30-de-ce785ed2dd8af124",
-    "fecha": "2026-11-19T16:15:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "30e7c83bcc0a83c5dac0ac1a10d7fb17adec3abfdf1da53bf37dc7a66fb3411d",
-    "titulo": "BAAN Holding Group Company presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:15 BAAN Holding Group Company presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/baan-holding-group-company-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-mese-ce785ed2dd8af22d",
-    "fecha": "2026-11-19T16:15:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "a8c5ad819eb845545232fb23669ead9e49f7670e1ee8588e9713457e7eea9e8e",
-    "titulo": "Najran Cement Company publica sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:15 Najran Cement Company publica sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/najran-cement-company-publica-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerr-ce785ed2dd8af223",
-    "fecha": "2026-11-19T16:15:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "693a22aa9e90e9beaa231cb9cc3e473dda0f6de82008af8614545dae7713ee03",
-    "titulo": "Real Fastigheter AB (publ) presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:15 Real Fastigheter AB (publ) presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/real-fastigheter-ab-publ-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-mese-ce785ed2dd8af221",
-    "fecha": "2026-11-19T16:15:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "b7ca77a6696d22bfd1f35880d3ee63526cfa5abd9e8b2ed3a3cfa8787b8df3b4",
-    "titulo": "Scandinavian Medical Solutions A/S publica sus resultados del ejercicio cerrado a 30 de septiembre de 2026",
-    "descripcion": "17:13 Scandinavian Medical Solutions A/S publica sus resultados del ejercicio cerrado a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/scandinavian-medical-solutions-a-s-publica-sus-resultados-del-ejercicio-cerrado-a-30-de-septiembre-d-ce785ed2dd8af32c",
-    "fecha": "2026-11-19T16:13:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "6f0cab397b009cc71b095aecbfdaba838d1e47ede081f1539ef53d6cad2441ff",
-    "titulo": "Quest Holdings S.A. publica sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:13 Quest Holdings S.A. publica sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/quest-holdings-s-a-publica-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrad-ce785ed2dd8af325",
-    "fecha": "2026-11-19T16:13:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "2800845ea6fa435f2978090ca4bc9dc5fe3c9fe88e1565b868799305ec8d494f",
-    "titulo": "Parkson Retail Group Limited presenta sus resultados del tercer trimestre y de los nueve primeros meses concluidos el 30 de septiembre de 2026",
-    "descripcion": "17:12 Parkson Retail Group Limited presenta sus resultados del tercer trimestre y de los nueve primeros meses concluidos el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/parkson-retail-group-limited-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-me-ce785ed2dd8af426",
-    "fecha": "2026-11-19T16:12:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "4453328fa14b8ae868086afafae242e0a8a9c6c93c976282590b9d01f7e48bea",
-    "titulo": "Walmart Inc. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 31 de octubre de 2026",
-    "descripcion": "17:10 Walmart Inc. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 31 de octubre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/walmart-inc-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrados-a-3-ce785ed2dd8af527",
-    "fecha": "2026-11-19T16:10:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "a8e1d1ffdec082b23d03cf5365bb278d6f09c397bd1eebc5c817bcf6b6431d55",
-    "titulo": "A1 A.K. Koh Group Berhad presenta sus resultados del primer trimestre finalizado el 30 de septiembre de 2026",
-    "descripcion": "17:10 A1 A.K. Koh Group Berhad presenta sus resultados del primer trimestre finalizado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/a1-a-k-koh-group-berhad-presenta-sus-resultados-del-primer-trimestre-finalizado-el-30-de-septiembre-ce785ed2dd8af526",
-    "fecha": "2026-11-19T16:10:00+00:00",
-    "seccion": "Resultados financieros"
-  },
-  {
-    "id": "a43343f40335c23c36c5b47cd97ac907cb2b0a4e72b8ccedd2f11de5f274597e",
-    "titulo": "New Hoong Fatt Holdings Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026",
-    "descripcion": "17:09 New Hoong Fatt Holdings Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/new-hoong-fatt-holdings-berhad-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-ce785ed2dd8af620",
-    "fecha": "2026-11-19T16:09:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "a27707d2cd0af1adcdb9f30724d5a5f691c4880aba83a88b565b8f5f40757871",
-    "titulo": "Eksons Corporation Berhad presenta sus resultados del segundo trimestre y del semestre cerrado el 30 de septiembre de 2026",
-    "descripcion": "17:09 Eksons Corporation Berhad presenta sus resultados del segundo trimestre y del semestre cerrado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/eksons-corporation-berhad-presenta-sus-resultados-del-segundo-trimestre-y-del-semestre-cerrado-el-30-ce785ed2dd8af627",
-    "fecha": "2026-11-19T16:09:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "42bc835bfda8ddfc4ed5ad6420000acda0b0f340c0073dc71d57fe4ab23ebf61",
-    "titulo": "Lula critica a los mercados por lucrarse con la 'especulación'",
-    "descripcion": "17:08 Lula critica a los mercados por lucrarse con la 'especulación' RE",
-    "url": "https://es.marketscreener.com/noticias/lula-critica-a-los-mercados-por-lucrarse-con-la-especulaci-n-ce785ed2dd8af720",
-    "fecha": "2026-11-19T16:08:00+00:00",
-    "seccion": "Macroeconomía"
-  },
-  {
-    "id": "59c931ca421d4cb12f3869eca5b7a9eae54b29fd83a31b4096c281fcd949bd29",
-    "titulo": "Upside Gold Corp. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:08 Upside Gold Corp. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/upside-gold-corp-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrado-ce785ed2dd8af624",
-    "fecha": "2026-11-19T16:08:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "87460ea9aeb83c5204f89ce67f1cbcb8b64a0c8a5513433795cfb010817a8816",
-    "titulo": "North Asia Strategic Holdings Limited publica sus resultados del semestre finalizado el 30 de septiembre de 2026",
-    "descripcion": "17:08 North Asia Strategic Holdings Limited publica sus resultados del semestre finalizado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/north-asia-strategic-holdings-limited-publica-sus-resultados-del-semestre-finalizado-el-30-de-septie-ce785ed2dd8af723",
-    "fecha": "2026-11-19T16:08:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "4251e65f83578f61bf082b2cc6d3c95c082b89497fcbe296577fcb8920d63132",
-    "titulo": "BranchOut Food anuncia un primer pedido de chips de fresa por parte de Wholesale Club",
-    "descripcion": "17:06 BranchOut Food anuncia un primer pedido de chips de fresa por parte de Wholesale Club CI",
-    "url": "https://es.marketscreener.com/noticias/branchout-food-anuncia-un-primer-pedido-de-chips-de-fresa-por-parte-de-wholesale-club-ce785ed2dd8bfe20",
-    "fecha": "2026-11-19T16:06:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "65670a2f15ae7dc9e29b9237efcf6e89d5feb29ad55c04e7a21a79c094e79e7b",
-    "titulo": "Stadtwerke Ludwigsburg-Kornwestheim encarga sistemas adicionales de almacenamiento en baterías a Ads-Tec Energy",
-    "descripcion": "17:05 Stadtwerke Ludwigsburg-Kornwestheim encarga sistemas adicionales de almacenamiento en baterías a Ads-Tec Energy CI",
-    "url": "https://es.marketscreener.com/noticias/stadtwerke-ludwigsburg-kornwestheim-encarga-sistemas-adicionales-de-almacenamiento-en-bater-as-a-ads-ce785ed2dd8bff27",
-    "fecha": "2026-11-19T16:05:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "0eecdaaaa63c072f10d054f60a4148b1465d54fe90bff9e6f0fc850874e400c4",
-    "titulo": "Guanajuato Silver Company Ltd. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026",
-    "descripcion": "17:04 Guanajuato Silver Company Ltd. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/guanajuato-silver-company-ltd-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-ce785ed2dd8bf121",
-    "fecha": "2026-11-19T16:04:00+00:00",
-    "seccion": "Materias primas"
-  },
-  {
-    "id": "a661bee797d7bfc0f9a398c75f3e6faaa4045d107b116d8f13d995d8df9cc96e",
-    "titulo": "Decibel Cannabis Company Inc. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:04 Decibel Cannabis Company Inc. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/decibel-cannabis-company-inc-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-m-ce785ed2dd8bf122",
-    "fecha": "2026-11-19T16:04:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "d132955c3ffd1e9219ed1c07411d9a1822ca5da121270ae017ece1188921ea5d",
-    "titulo": "Insas Berhad publica sus resultados del primer trimestre cerrado el 30 de septiembre de 2026",
-    "descripcion": "17:03 Insas Berhad publica sus resultados del primer trimestre cerrado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/insas-berhad-publica-sus-resultados-del-primer-trimestre-cerrado-el-30-de-septiembre-de-2026-ce785ed2dd8bf120",
-    "fecha": "2026-11-19T16:03:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "7ac644a31a9eb44b8cd3753f00b56b8fc3e86b828c95150150d8aa8a10d2298f",
-    "titulo": "KESM Industries Berhad presenta los resultados del primer trimestre cerrado el 31 de octubre de 2026",
-    "descripcion": "17:03 KESM Industries Berhad presenta los resultados del primer trimestre cerrado el 31 de octubre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/kesm-industries-berhad-presenta-los-resultados-del-primer-trimestre-cerrado-el-31-de-octubre-de-2026-ce785ed2dd8bf127",
-    "fecha": "2026-11-19T16:03:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "b56de3275aa01992ca14c8020565af15a050274d0291abe2271a8ff981c468fc",
-    "titulo": "Berjaya Assets Berhad presenta los resultados del primer trimestre finalizado el 30 de septiembre de 2026",
-    "descripcion": "17:03 Berjaya Assets Berhad presenta los resultados del primer trimestre finalizado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/berjaya-assets-berhad-presenta-los-resultados-del-primer-trimestre-finalizado-el-30-de-septiembre-de-ce785ed2dd8bf22d",
-    "fecha": "2026-11-19T16:03:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "b51887d10c9e28c72f44feb88905b3a7e40deec4f05f24aeee135c0d71aa8fd1",
-    "titulo": "Can-One Berhad presenta los resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026",
-    "descripcion": "17:03 Can-One Berhad presenta los resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/can-one-berhad-presenta-los-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrados-e-ce785ed2dd8bf223",
-    "fecha": "2026-11-19T16:03:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "708d23b178c8be6699b39646f6a1c139592433a7a51c3a9961e11414a44031de",
-    "titulo": "ROK Resources Inc. presenta los resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:03 ROK Resources Inc. presenta los resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/rok-resources-inc-presenta-los-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrad-ce785ed2dd8bf221",
-    "fecha": "2026-11-19T16:03:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "9309fff68477e64fc0905a2451a9133d6b3dda4f7afc761ae8a619bb9dc79c87",
-    "titulo": "Farm Price Holdings Berhad presenta sus resultados correspondientes al tercer trimestre y a los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:02 Farm Price Holdings Berhad presenta sus resultados correspondientes al tercer trimestre y a los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/farm-price-holdings-berhad-presenta-sus-resultados-correspondientes-al-tercer-trimestre-y-a-los-nuev-ce785ed2dd8bf227",
-    "fecha": "2026-11-19T16:02:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "daf792dc36073c305560b7f252b35e12b647d2fc248055aca2e96fc4af6fdba2",
-    "titulo": "Dancomech Holdings Berhad presenta sus resultados correspondientes al tercer trimestre y a los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:02 Dancomech Holdings Berhad presenta sus resultados correspondientes al tercer trimestre y a los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/dancomech-holdings-berhad-presenta-sus-resultados-correspondientes-al-tercer-trimestre-y-a-los-nueve-ce785ed2dd8bf32c",
-    "fecha": "2026-11-19T16:02:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "006cb47c637f6f1d360982b273f439a42836e4dfa4f2f8b3a0bf491f9a2e0802",
-    "titulo": "3REN Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:02 3REN Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/3ren-berhad-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerrados-a-30-ce785ed2dd8bf225",
-    "fecha": "2026-11-19T16:02:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "19243452b853378129f793d49242243745de3604910f908244c1f79018a64b5b",
-    "titulo": "Mestron Holdings Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:02 Mestron Holdings Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/mestron-holdings-berhad-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-c-ce785ed2dd8bf322",
-    "fecha": "2026-11-19T16:02:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "2fdd34f4e9bc2c2f10c225fd78858e6aa13f0e22757e63ee46cefb643528bfdf",
-    "titulo": "Evergreen Max Cash Capital Berhad presenta sus resultados correspondientes al tercer trimestre y a los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:02 Evergreen Max Cash Capital Berhad presenta sus resultados correspondientes al tercer trimestre y a los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/evergreen-max-cash-capital-berhad-presenta-sus-resultados-correspondientes-al-tercer-trimestre-y-a-l-ce785ed2dd8bf326",
-    "fecha": "2026-11-19T16:02:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "64f8bdb9e987a70d77be21eb2094da08a000da500dc638f94b4dd444946319c2",
-    "titulo": "Formosa Prosonic Industries Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:01 Formosa Prosonic Industries Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/formosa-prosonic-industries-berhad-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-prime-ce785ed2dd8bf324",
-    "fecha": "2026-11-19T16:01:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "41dc20d0f929e738581599d04dff167017e39ac67bfa4ba1702c779c703a7990",
-    "titulo": "THMY Holdings Berhad presenta sus resultados del segundo trimestre y del primer semestre cerrado a 30 de septiembre de 2026",
-    "descripcion": "17:01 THMY Holdings Berhad presenta sus resultados del segundo trimestre y del primer semestre cerrado a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/thmy-holdings-berhad-presenta-sus-resultados-del-segundo-trimestre-y-del-primer-semestre-cerrado-a-3-ce785ed2dd8bf423",
-    "fecha": "2026-11-19T16:01:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "2d586af8cd130b8b486d620d305dabf24c1d307ee5b7bfa0c8834ec4385db0d0",
-    "titulo": "PLYTEC Holding Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026",
-    "descripcion": "17:00 PLYTEC Holding Berhad presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/plytec-holding-berhad-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cer-ce785ed2dd8bf527",
-    "fecha": "2026-11-19T16:00:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "19672fff969418eba3104b5ff8b0f42d9570be4a90dee16a5a199b6e1335bcfe",
-    "titulo": "M K Land Holdings Berhad presenta los resultados del primer trimestre cerrado el 30 de septiembre de 2026",
-    "descripcion": "17:00 M K Land Holdings Berhad presenta los resultados del primer trimestre cerrado el 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/m-k-land-holdings-berhad-presenta-los-resultados-del-primer-trimestre-cerrado-el-30-de-septiembre-de-ce785ed2dd8bf623",
-    "fecha": "2026-11-19T16:00:00+00:00",
-    "seccion": "Sorpresas negativas"
-  },
-  {
-    "id": "0caa11ff1219e4337948bf36e83c7dc8c993e6838f861852057562cffa18e2d3",
-    "titulo": "RCE Capital Berhad presenta los resultados del segundo trimestre y del semestre cerrado a 30 de septiembre de 2026",
-    "descripcion": "17:00 RCE Capital Berhad presenta los resultados del segundo trimestre y del semestre cerrado a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/rce-capital-berhad-presenta-los-resultados-del-segundo-trimestre-y-del-semestre-cerrado-a-30-de-sept-ce785ed2dd8bf526",
-    "fecha": "2026-11-19T16:00:00+00:00",
-    "seccion": "Sorpresas positivas"
-  },
-  {
-    "id": "0cfcca6676882237e49063764da406fcc4b23c5ff15312dd2a651d69c78d8cff",
-    "titulo": "MHC Plantations Bhd. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026",
-    "descripcion": "17:00 MHC Plantations Bhd. presenta sus resultados del tercer trimestre y de los nueve primeros meses cerrados a 30 de septiembre de 2026 CI",
-    "url": "https://es.marketscreener.com/noticias/mhc-plantations-bhd-presenta-sus-resultados-del-tercer-trimestre-y-de-los-nueve-primeros-meses-cerr-ce785ed2dd8bf525",
-    "fecha": "2026-11-19T16:00:00+00:00",
-    "seccion": "Sorpresas positivas"
   }
 ]
